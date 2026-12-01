@@ -1,0 +1,40 @@
+---
+import Base from "../layouts/Base.astro";
+import BulletinView from "../components/BulletinView.astro";
+import NewsCard from "../components/NewsCard.astro";
+import { site } from "../config/site.mjs";
+import { homeDescription, latestMonth, neighbors } from "../lib/bulletins";
+import { monthLabel } from "../lib/dates";
+import { datasetLd } from "../lib/seo";
+import { publishedNews } from "../lib/news";
+
+const loaded = latestMonth();
+const { prev, next } = neighbors(loaded.id);
+const posts = await publishedNews();
+const weekly = posts.find((post) => post.data.type === "weekly");
+const rest = posts.filter((post) => post !== weekly);
+const homePosts = (weekly ? [weekly, ...rest] : posts).slice(0, 3);
+const title = `${monthLabel(loaded.id)}美国移民排期 · Visa Bulletin 中文版 | ${site.name}`;
+const description = homeDescription(loaded);
+---
+
+<Base title={title} description={description} wide jsonLd={[datasetLd(loaded)]}>
+  <BulletinView loaded={loaded} prev={prev} next={next} showKicker permanentLink />
+  <section class="prose-block">
+    <h2>最新新闻</h2>
+    {
+      homePosts.length === 0 ? (
+        <p class="empty">还没有已发布的新闻。周报和快讯出来后，会列在这里。</p>
+      ) : (
+        homePosts.map((post, index) => <NewsCard post={post} featured={index === 0 && post.data.type === "weekly"} />)
+      )
+    }
+    <p><a href="/news/">全部新闻</a></p>
+  </section>
+  <section class="prose-block">
+    <h2>看懂排期</h2>
+    <p class="empty">
+      经验文章还在整理。可以先看<a href="/sources/">表A和表B的说明</a>。
+    </p>
+  </section>
+</Base>

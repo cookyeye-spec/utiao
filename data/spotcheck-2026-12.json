@@ -1,0 +1,107 @@
+[
+  {
+    "cell": "2026-12 family/final_action/F4/INDIA",
+    "json": "15FEB07",
+    "raw_html": "15FEB07",
+    "match": true,
+    "tr": "<tr><td>F4</td> <td>22OCT12</td> <td>22OCT12</td> <td>15FEB07</td> <td>22APR01<br> </td> <td>15MAY09</td> </tr>"
+  },
+  {
+    "cell": "2026-12 family/dates_for_filing/F2A/CHINA-mainland born",
+    "json": "C",
+    "raw_html": "C",
+    "match": true,
+    "tr": "<tr><td>F2A</td> <td>C</td> <td>C</td> <td>C</td> <td>C</td> <td>C</td> </tr>"
+  },
+  {
+    "cell": "2026-12 employment/final_action/2nd/CHINA-mainland born",
+    "json": "01OCT21",
+    "raw_html": "01OCT21",
+    "match": true,
+    "tr": "<tr><td>2nd</td> <td>01APR25</td> <td>01OCT21</td> <td>01NOV13</td> <td>01APR25</td> <td>01APR25</td> </tr>"
+  },
+  {
+    "cell": "2026-12 employment/dates_for_filing/3rd/INDIA",
+    "json": "15JAN15",
+    "raw_html": "15JAN15",
+    "match": true,
+    "tr": "<tr><td>3rd</td> <td>01AUG24</td> <td>01APR24</td> <td>15JAN15</td> <td>01AUG24</td> <td>01JAN24</td> </tr>"
+  },
+  {
+    "cell": "2026-12 employment/final_action/5th Unreserved (including C5, T5, I5, R5, NU, RU)/CHINA-mainland born",
+    "json": "01JAN17",
+    "raw_html": "01JAN17",
+    "match": true,
+    "tr": "<tr><td>5th Unreserved<br> (including C5, T5, I5, R5, NU, RU)</td> <td>C</td> <td>01JAN17</td> <td>01DEC23</td> <td>C</td> <td>C</td> </tr>"
+  },
+  {
+    "cell": "2026-12 family/final_action/F1/CHINA-mainland born",
+    "json": "22JAN21",
+    "raw_html": "22JAN21",
+    "match": true,
+    "tr": "<tr><td>F1</td> <td>22JAN21</td> <td>22JAN21</td> <td>22JAN21</td> <td>22SEP08</td> <td>01NOV13</td> </tr>"
+  },
+  {
+    "cell": "2026-12 employment/final_action/1st/INDIA",
+    "json": "01FEB23",
+    "raw_html": "01FEB23",
+    "match": true,
+    "tr": "<tr><td>1st</td> <td>C</td> <td>01AUG23</td> <td>01FEB23</td> <td>C</td> <td>C</td> </tr>"
+  },
+  {
+    "cell": "2026-12 employment/final_action/Other Workers/MEXICO",
+    "json": "01JUN22",
+    "raw_html": "01JUN22",
+    "match": true,
+    "tr": "<tr><td>Other Workers</td> <td>01JUN22</td> <td>01OCT19</td> <td>22JAN14</td> <td>01JUN22</td> <td>01JAN22</td> </tr>"
+  },
+  {
+    "cell": "2026-12 employment/final_action/3rd/MEXICO",
+    "json": "15JUN24",
+    "raw_html": "15JUN24",
+    "match": true,
+    "tr": "<tr><td>3rd</td> <td>15JUN24</td> <td>22JAN22</td> <td>22JAN14</td> <td>15JUN24</td> <td>15AUG23</td> </tr>"
+  },
+  {
+    "cell": "2026-12 employment/dates_for_filing/5th Set Aside: (High Unemployment: NH, RH - 10%)/PHILIPPINES",
+    "json": "C",
+    "raw_html": "C",
+    "match": true,
+    "tr": "<tr><td>5th Set Aside:<br> (High Unemployment: NH, RH - 10%)</td> <td>C</td> <td>C</td> <td>C</td> <td>C</td> <td>C</td> </tr>"
+  },
+  {
+    "cell": "2026-12 family/final_action/F4/All Chargeability Areas Except Those Listed",
+    "json": "22OCT12",
+    "raw_html": "22OCT12",
+    "match": true,
+    "tr": "<tr><td>F4</td> <td>22OCT12</td> <td>22OCT12</td> <td>15FEB07</td> <td>22APR01<br> </td> <td>15MAY09</td> </tr>"
+  },
+  {
+    "cell": "2026-11 family/final_action/F4/INDIA",
+    "json": "15DEC06",
+    "raw_html": "15DEC06",
+    "match": true,
+    "tr": "<tr><td>F4</td> <td>22OCT12</td> <td>22OCT12</td> <td>15DEC06</td> <td>22APR01<br> </td> <td>15MAY08</td> </tr>"
+  },
+  {
+    "cell": "2026-11 employment/final_action/5th Unreserved (including C5, T5, I5, R5, NU, RU)/CHINA-mainland born",
+    "json": "01DEC16",
+    "raw_html": "01DEC16",
+    "match": true,
+    "tr": "<tr><td>5th Unreserved<br> (including C5, T5, I5, R5, NU, RU)</td> <td>C</td> <td>01DEC16</td> <td>01DEC23</td> <td>C</td> <td>C</td> </tr>"
+  },
+  {
+    "cell": "2026-11 employment/dates_for_filing/3rd/CHINA-mainland born",
+    "json": "01APR24",
+    "raw_html": "01APR24",
+    "match": true,
+    "tr": "<tr><td>3rd</td> <td>01AUG24</td> <td>01APR24</td> <td>15JAN15</td> <td>01AUG24</td> <td>01JAN24</td> </tr>"
+  },
+  {
+    "cell": "2026-11 family/final_action/F4/PHILIPPINES",
+    "json": "15MAY08",
+    "raw_html": "15MAY08",
+    "match": true,
+    "tr": "<tr><td>F4</td> <td>22OCT12</td> <td>22OCT12</td> <td>15DEC06</td> <td>22APR01<br> </td> <td>15MAY08</td> </tr>"
+  }
+]

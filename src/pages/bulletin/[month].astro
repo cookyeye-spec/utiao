@@ -1,0 +1,28 @@
+---
+import Base from "../../layouts/Base.astro";
+import BulletinView from "../../components/BulletinView.astro";
+import { site } from "../../config/site.mjs";
+import { getMonths, getMonth, monthDescription, neighbors } from "../../lib/bulletins";
+import { monthLabel } from "../../lib/dates";
+import { datasetLd } from "../../lib/seo";
+
+export function getStaticPaths() {
+  return getMonths().map((month) => ({ params: { month: month.id } }));
+}
+
+const id = Astro.params.month ?? "";
+const loaded = getMonth(id);
+const { prev, next } = neighbors(id);
+const label = monthLabel(id);
+const title = `${label}美国移民排期表（Visa Bulletin） | ${site.name}`;
+const description = monthDescription(loaded);
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "排期归档", href: "/bulletin/" },
+  { name: label, href: `/bulletin/${id}/` },
+];
+---
+
+<Base title={title} description={description} crumbs={crumbs} wide jsonLd={[datasetLd(loaded)]}>
+  <BulletinView loaded={loaded} prev={prev} next={next} />
+</Base>

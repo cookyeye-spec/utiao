@@ -1,0 +1,26 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../config/site.mjs";
+
+const title = `免责声明 | ${site.name}`;
+const description =
+  "油条网内容整理自公开的美国签证排期，仅供阅读，不构成法律建议，也不推荐律师或中介。办理前请以官方原文为准。";
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "免责声明", href: "/disclaimer/" },
+];
+---
+
+<Base title={title} description={description} crumbs={crumbs}>
+  <h1>免责声明</h1>
+  <p>{site.disclaimer}</p>
+  <p>
+    排期表、新闻和说明只帮助阅读公开信息。它不能代替你自己的判断，也不能代替律师对个案的意见。政策、表格和费用会变，办理前请核对美国国务院、USCIS
+    或其他主管机关的原文。
+  </p>
+  <p>本站不代理移民申请，不推荐律师，也不放置中介或推广链接。</p>
+  <p>
+    如果本站整理和官方原文不一致，以官方原文为准。欢迎把差异发到
+    <a href={`mailto:${site.email}`}>{site.email}</a>。
+  </p>
+</Base>

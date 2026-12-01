@@ -1,0 +1,18 @@
+---
+import { site } from "../config/site.mjs";
+const year = new Date().getUTCFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap wrap-wide">
+    <nav aria-label="页脚">
+      <a href="/about/">关于</a>
+      <a href="/sources/">数据来源</a>
+      <a href="/disclaimer/">免责声明</a>
+      <a href="/sitemap.xml">网站地图</a>
+    </nav>
+    <p class="disclaimer">{site.disclaimer}</p>
+    <p class="slogan">{site.slogan}</p>
+    <p class="fine">© {year} {site.byline}</p>
+  </div>
+</footer>

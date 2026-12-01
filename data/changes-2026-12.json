@@ -1,0 +1,1432 @@
+{
+  "month": "2026-12",
+  "baseline": "2026-11",
+  "summary": {
+    "unchanged": 138,
+    "advanced": 12
+  },
+  "changes": {
+    "family": {
+      "final_action": {
+        "F1": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "22JAN21",
+            "new_raw": "22JAN21",
+            "old_date": "2021-01-22",
+            "new_date": "2021-01-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "22JAN21",
+            "new_raw": "22JAN21",
+            "old_date": "2021-01-22",
+            "new_date": "2021-01-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "22JAN21",
+            "new_raw": "22JAN21",
+            "old_date": "2021-01-22",
+            "new_date": "2021-01-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "22SEP08",
+            "new_raw": "22SEP08",
+            "old_date": "2008-09-22",
+            "new_date": "2008-09-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01NOV13",
+            "new_raw": "01NOV13",
+            "old_date": "2013-11-01",
+            "new_date": "2013-11-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "F2A": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "22OCT26",
+            "new_raw": "22NOV26",
+            "old_date": "2026-10-22",
+            "new_date": "2026-11-22",
+            "days": 31,
+            "months_approx": 1.0,
+            "status": "advanced"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "22OCT26",
+            "new_raw": "22NOV26",
+            "old_date": "2026-10-22",
+            "new_date": "2026-11-22",
+            "days": 31,
+            "months_approx": 1.0,
+            "status": "advanced"
+          },
+          "INDIA": {
+            "old_raw": "22OCT26",
+            "new_raw": "22NOV26",
+            "old_date": "2026-10-22",
+            "new_date": "2026-11-22",
+            "days": 31,
+            "months_approx": 1.0,
+            "status": "advanced"
+          },
+          "MEXICO": {
+            "old_raw": "22APR26",
+            "new_raw": "22MAY26",
+            "old_date": "2026-04-22",
+            "new_date": "2026-05-22",
+            "days": 30,
+            "months_approx": 1.0,
+            "status": "advanced"
+          },
+          "PHILIPPINES": {
+            "old_raw": "22OCT26",
+            "new_raw": "22NOV26",
+            "old_date": "2026-10-22",
+            "new_date": "2026-11-22",
+            "days": 31,
+            "months_approx": 1.0,
+            "status": "advanced"
+          }
+        },
+        "F2B": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "22AUG20",
+            "new_raw": "22AUG20",
+            "old_date": "2020-08-22",
+            "new_date": "2020-08-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "22AUG20",
+            "new_raw": "22AUG20",
+            "old_date": "2020-08-22",
+            "new_date": "2020-08-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "22AUG20",
+            "new_raw": "22AUG20",
+            "old_date": "2020-08-22",
+            "new_date": "2020-08-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "15MAY10",
+            "new_raw": "15MAY10",
+            "old_date": "2010-05-15",
+            "new_date": "2010-05-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01OCT13",
+            "new_raw": "01OCT13",
+            "old_date": "2013-10-01",
+            "new_date": "2013-10-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "F3": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "22OCT15",
+            "new_raw": "22OCT15",
+            "old_date": "2015-10-22",
+            "new_date": "2015-10-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "22OCT15",
+            "new_raw": "22OCT15",
+            "old_date": "2015-10-22",
+            "new_date": "2015-10-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "22OCT15",
+            "new_raw": "22OCT15",
+            "old_date": "2015-10-22",
+            "new_date": "2015-10-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "15JUL01",
+            "new_raw": "15JUL02",
+            "old_date": "2001-07-15",
+            "new_date": "2002-07-15",
+            "days": 365,
+            "months_approx": 12.0,
+            "status": "advanced"
+          },
+          "PHILIPPINES": {
+            "old_raw": "22JUL06",
+            "new_raw": "01AUG06",
+            "old_date": "2006-07-22",
+            "new_date": "2006-08-01",
+            "days": 10,
+            "months_approx": 0.3,
+            "status": "advanced"
+          }
+        },
+        "F4": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "22OCT12",
+            "new_raw": "22OCT12",
+            "old_date": "2012-10-22",
+            "new_date": "2012-10-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "22OCT12",
+            "new_raw": "22OCT12",
+            "old_date": "2012-10-22",
+            "new_date": "2012-10-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "15DEC06",
+            "new_raw": "15FEB07",
+            "old_date": "2006-12-15",
+            "new_date": "2007-02-15",
+            "days": 62,
+            "months_approx": 2.0,
+            "status": "advanced"
+          },
+          "MEXICO": {
+            "old_raw": "22APR01",
+            "new_raw": "22APR01",
+            "old_date": "2001-04-22",
+            "new_date": "2001-04-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "15MAY08",
+            "new_raw": "15MAY09",
+            "old_date": "2008-05-15",
+            "new_date": "2009-05-15",
+            "days": 365,
+            "months_approx": 12.0,
+            "status": "advanced"
+          }
+        }
+      },
+      "dates_for_filing": {
+        "F1": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01FEB21",
+            "new_raw": "01FEB21",
+            "old_date": "2021-02-01",
+            "new_date": "2021-02-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01FEB21",
+            "new_raw": "01FEB21",
+            "old_date": "2021-02-01",
+            "new_date": "2021-02-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01FEB21",
+            "new_raw": "01FEB21",
+            "old_date": "2021-02-01",
+            "new_date": "2021-02-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "01DEC08",
+            "new_raw": "01DEC08",
+            "old_date": "2008-12-01",
+            "new_date": "2008-12-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "22APR15",
+            "new_raw": "22APR15",
+            "old_date": "2015-04-22",
+            "new_date": "2015-04-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "F2A": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "F2B": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01SEP20",
+            "new_raw": "01SEP20",
+            "old_date": "2020-09-01",
+            "new_date": "2020-09-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01SEP20",
+            "new_raw": "01SEP20",
+            "old_date": "2020-09-01",
+            "new_date": "2020-09-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01SEP20",
+            "new_raw": "01SEP20",
+            "old_date": "2020-09-01",
+            "new_date": "2020-09-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "22MAR11",
+            "new_raw": "22MAR11",
+            "old_date": "2011-03-22",
+            "new_date": "2011-03-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01OCT14",
+            "new_raw": "01OCT14",
+            "old_date": "2014-10-01",
+            "new_date": "2014-10-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "F3": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01NOV15",
+            "new_raw": "01NOV15",
+            "old_date": "2015-11-01",
+            "new_date": "2015-11-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01NOV15",
+            "new_raw": "01NOV15",
+            "old_date": "2015-11-01",
+            "new_date": "2015-11-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01NOV15",
+            "new_raw": "01NOV15",
+            "old_date": "2015-11-01",
+            "new_date": "2015-11-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "01DEC02",
+            "new_raw": "01DEC02",
+            "old_date": "2002-12-01",
+            "new_date": "2002-12-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "22OCT06",
+            "new_raw": "22OCT06",
+            "old_date": "2006-10-22",
+            "new_date": "2006-10-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "F4": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01NOV12",
+            "new_raw": "01NOV12",
+            "old_date": "2012-11-01",
+            "new_date": "2012-11-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01NOV12",
+            "new_raw": "01NOV12",
+            "old_date": "2012-11-01",
+            "new_date": "2012-11-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01FEB07",
+            "new_raw": "15AUG07",
+            "old_date": "2007-02-01",
+            "new_date": "2007-08-15",
+            "days": 195,
+            "months_approx": 6.4,
+            "status": "advanced"
+          },
+          "MEXICO": {
+            "old_raw": "30APR01",
+            "new_raw": "30APR01",
+            "old_date": "2001-04-30",
+            "new_date": "2001-04-30",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "22MAR09",
+            "new_raw": "15NOV09",
+            "old_date": "2009-03-22",
+            "new_date": "2009-11-15",
+            "days": 238,
+            "months_approx": 7.8,
+            "status": "advanced"
+          }
+        }
+      }
+    },
+    "employment": {
+      "final_action": {
+        "1st": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01AUG23",
+            "new_raw": "01AUG23",
+            "old_date": "2023-08-01",
+            "new_date": "2023-08-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01FEB23",
+            "new_raw": "01FEB23",
+            "old_date": "2023-02-01",
+            "new_date": "2023-02-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "2nd": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01APR25",
+            "new_raw": "01APR25",
+            "old_date": "2025-04-01",
+            "new_date": "2025-04-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01OCT21",
+            "new_raw": "01OCT21",
+            "old_date": "2021-10-01",
+            "new_date": "2021-10-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01NOV13",
+            "new_raw": "01NOV13",
+            "old_date": "2013-11-01",
+            "new_date": "2013-11-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "01APR25",
+            "new_raw": "01APR25",
+            "old_date": "2025-04-01",
+            "new_date": "2025-04-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01APR25",
+            "new_raw": "01APR25",
+            "old_date": "2025-04-01",
+            "new_date": "2025-04-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "3rd": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "15JUN24",
+            "new_raw": "15JUN24",
+            "old_date": "2024-06-15",
+            "new_date": "2024-06-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "22JAN22",
+            "new_raw": "22JAN22",
+            "old_date": "2022-01-22",
+            "new_date": "2022-01-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "22JAN14",
+            "new_raw": "22JAN14",
+            "old_date": "2014-01-22",
+            "new_date": "2014-01-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "15JUN24",
+            "new_raw": "15JUN24",
+            "old_date": "2024-06-15",
+            "new_date": "2024-06-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "15AUG23",
+            "new_raw": "15AUG23",
+            "old_date": "2023-08-15",
+            "new_date": "2023-08-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "Other Workers": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01JUN22",
+            "new_raw": "01JUN22",
+            "old_date": "2022-06-01",
+            "new_date": "2022-06-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01OCT19",
+            "new_raw": "01OCT19",
+            "old_date": "2019-10-01",
+            "new_date": "2019-10-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "22JAN14",
+            "new_raw": "22JAN14",
+            "old_date": "2014-01-22",
+            "new_date": "2014-01-22",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "01JUN22",
+            "new_raw": "01JUN22",
+            "old_date": "2022-06-01",
+            "new_date": "2022-06-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01JAN22",
+            "new_raw": "01JAN22",
+            "old_date": "2022-01-01",
+            "new_date": "2022-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "4th": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "Certain Religious Workers": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "15DEC22",
+            "new_raw": "15DEC22",
+            "old_date": "2022-12-15",
+            "new_date": "2022-12-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "5th Unreserved (including C5, T5, I5, R5, NU, RU)": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01DEC16",
+            "new_raw": "01JAN17",
+            "old_date": "2016-12-01",
+            "new_date": "2017-01-01",
+            "days": 31,
+            "months_approx": 1.0,
+            "status": "advanced"
+          },
+          "INDIA": {
+            "old_raw": "01DEC23",
+            "new_raw": "01DEC23",
+            "old_date": "2023-12-01",
+            "new_date": "2023-12-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "5th Set Aside: Rural (20%, including NR, RR)": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "5th Set Aside: High Unemployment (10%, including NH, RH)": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "5th Set Aside: Infrastructure (2%, including RI)": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        }
+      },
+      "dates_for_filing": {
+        "1st": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01JUL24",
+            "new_raw": "01JUL24",
+            "old_date": "2024-07-01",
+            "new_date": "2024-07-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01JUL24",
+            "new_raw": "01JUL24",
+            "old_date": "2024-07-01",
+            "new_date": "2024-07-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "2nd": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "15MAR26",
+            "new_raw": "15MAR26",
+            "old_date": "2026-03-15",
+            "new_date": "2026-03-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01JAN23",
+            "new_raw": "01JAN23",
+            "old_date": "2023-01-01",
+            "new_date": "2023-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "15JAN15",
+            "new_raw": "15JAN15",
+            "old_date": "2015-01-15",
+            "new_date": "2015-01-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "15MAR26",
+            "new_raw": "15MAR26",
+            "old_date": "2026-03-15",
+            "new_date": "2026-03-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "15MAR26",
+            "new_raw": "15MAR26",
+            "old_date": "2026-03-15",
+            "new_date": "2026-03-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "3rd": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01AUG24",
+            "new_raw": "01AUG24",
+            "old_date": "2024-08-01",
+            "new_date": "2024-08-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01APR24",
+            "new_raw": "01APR24",
+            "old_date": "2024-04-01",
+            "new_date": "2024-04-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "15JAN15",
+            "new_raw": "15JAN15",
+            "old_date": "2015-01-15",
+            "new_date": "2015-01-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "01AUG24",
+            "new_raw": "01AUG24",
+            "old_date": "2024-08-01",
+            "new_date": "2024-08-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01JAN24",
+            "new_raw": "01JAN24",
+            "old_date": "2024-01-01",
+            "new_date": "2024-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "Other Workers": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01JUL22",
+            "new_raw": "01JUL22",
+            "old_date": "2022-07-01",
+            "new_date": "2022-07-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01OCT20",
+            "new_raw": "01OCT20",
+            "old_date": "2020-10-01",
+            "new_date": "2020-10-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "15JAN15",
+            "new_raw": "15JAN15",
+            "old_date": "2015-01-15",
+            "new_date": "2015-01-15",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "01JUL22",
+            "new_raw": "01JUL22",
+            "old_date": "2022-07-01",
+            "new_date": "2022-07-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01JUN22",
+            "new_raw": "01JUN22",
+            "old_date": "2022-06-01",
+            "new_date": "2022-06-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "4th": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "Certain Religious Workers": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "01JAN25",
+            "new_raw": "01JAN25",
+            "old_date": "2025-01-01",
+            "new_date": "2025-01-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "5th Unreserved (including C5, T5, I5, R5)": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "01MAR21",
+            "new_raw": "01MAR21",
+            "old_date": "2021-03-01",
+            "new_date": "2021-03-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "01MAY24",
+            "new_raw": "01MAY24",
+            "old_date": "2024-05-01",
+            "new_date": "2024-05-01",
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "5th Set Aside: (Rural: NR, RR - 20%)": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "5th Set Aside: (High Unemployment: NH, RH - 10%)": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        },
+        "5th Set Aside: (Infrastructure: RI - 2%)": {
+          "All Chargeability Areas Except Those Listed": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "CHINA-mainland born": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "INDIA": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "MEXICO": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          },
+          "PHILIPPINES": {
+            "old_raw": "C",
+            "new_raw": "C",
+            "old_date": null,
+            "new_date": null,
+            "days": null,
+            "months_approx": null,
+            "status": "unchanged"
+          }
+        }
+      }
+    }
+  }
+}

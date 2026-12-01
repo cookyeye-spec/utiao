@@ -1,0 +1,685 @@
+{
+  "month": "2026-12",
+  "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+  "fetched_at": "2026-12-01T06:00:05+00:00",
+  "source_file": "raw/dec.html",
+  "fetch_note": "parsed from a browser-saved copy of source_url; fetched_at is parse time",
+  "uscis_filing_chart": {
+    "family": "dates_for_filing",
+    "employment": "dates_for_filing",
+    "source_url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin",
+    "note": null
+  },
+  "family": {
+    "final_action": {
+      "F1": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "22JAN21",
+          "date": "2021-01-22"
+        },
+        "CHINA-mainland born": {
+          "raw": "22JAN21",
+          "date": "2021-01-22"
+        },
+        "INDIA": {
+          "raw": "22JAN21",
+          "date": "2021-01-22"
+        },
+        "MEXICO": {
+          "raw": "22SEP08",
+          "date": "2008-09-22"
+        },
+        "PHILIPPINES": {
+          "raw": "01NOV13",
+          "date": "2013-11-01"
+        }
+      },
+      "F2A": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "22NOV26",
+          "date": "2026-11-22"
+        },
+        "CHINA-mainland born": {
+          "raw": "22NOV26",
+          "date": "2026-11-22"
+        },
+        "INDIA": {
+          "raw": "22NOV26",
+          "date": "2026-11-22"
+        },
+        "MEXICO": {
+          "raw": "22MAY26",
+          "date": "2026-05-22"
+        },
+        "PHILIPPINES": {
+          "raw": "22NOV26",
+          "date": "2026-11-22"
+        }
+      },
+      "F2B": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "22AUG20",
+          "date": "2020-08-22"
+        },
+        "CHINA-mainland born": {
+          "raw": "22AUG20",
+          "date": "2020-08-22"
+        },
+        "INDIA": {
+          "raw": "22AUG20",
+          "date": "2020-08-22"
+        },
+        "MEXICO": {
+          "raw": "15MAY10",
+          "date": "2010-05-15"
+        },
+        "PHILIPPINES": {
+          "raw": "01OCT13",
+          "date": "2013-10-01"
+        }
+      },
+      "F3": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "22OCT15",
+          "date": "2015-10-22"
+        },
+        "CHINA-mainland born": {
+          "raw": "22OCT15",
+          "date": "2015-10-22"
+        },
+        "INDIA": {
+          "raw": "22OCT15",
+          "date": "2015-10-22"
+        },
+        "MEXICO": {
+          "raw": "15JUL02",
+          "date": "2002-07-15"
+        },
+        "PHILIPPINES": {
+          "raw": "01AUG06",
+          "date": "2006-08-01"
+        }
+      },
+      "F4": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "22OCT12",
+          "date": "2012-10-22"
+        },
+        "CHINA-mainland born": {
+          "raw": "22OCT12",
+          "date": "2012-10-22"
+        },
+        "INDIA": {
+          "raw": "15FEB07",
+          "date": "2007-02-15"
+        },
+        "MEXICO": {
+          "raw": "22APR01",
+          "date": "2001-04-22"
+        },
+        "PHILIPPINES": {
+          "raw": "15MAY09",
+          "date": "2009-05-15"
+        }
+      }
+    },
+    "dates_for_filing": {
+      "F1": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01FEB21",
+          "date": "2021-02-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01FEB21",
+          "date": "2021-02-01"
+        },
+        "INDIA": {
+          "raw": "01FEB21",
+          "date": "2021-02-01"
+        },
+        "MEXICO": {
+          "raw": "01DEC08",
+          "date": "2008-12-01"
+        },
+        "PHILIPPINES": {
+          "raw": "22APR15",
+          "date": "2015-04-22"
+        }
+      },
+      "F2A": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "C",
+          "date": null
+        },
+        "INDIA": {
+          "raw": "C",
+          "date": null
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "F2B": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01SEP20",
+          "date": "2020-09-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01SEP20",
+          "date": "2020-09-01"
+        },
+        "INDIA": {
+          "raw": "01SEP20",
+          "date": "2020-09-01"
+        },
+        "MEXICO": {
+          "raw": "22MAR11",
+          "date": "2011-03-22"
+        },
+        "PHILIPPINES": {
+          "raw": "01OCT14",
+          "date": "2014-10-01"
+        }
+      },
+      "F3": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01NOV15",
+          "date": "2015-11-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01NOV15",
+          "date": "2015-11-01"
+        },
+        "INDIA": {
+          "raw": "01NOV15",
+          "date": "2015-11-01"
+        },
+        "MEXICO": {
+          "raw": "01DEC02",
+          "date": "2002-12-01"
+        },
+        "PHILIPPINES": {
+          "raw": "22OCT06",
+          "date": "2006-10-22"
+        }
+      },
+      "F4": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01NOV12",
+          "date": "2012-11-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01NOV12",
+          "date": "2012-11-01"
+        },
+        "INDIA": {
+          "raw": "15AUG07",
+          "date": "2007-08-15"
+        },
+        "MEXICO": {
+          "raw": "30APR01",
+          "date": "2001-04-30"
+        },
+        "PHILIPPINES": {
+          "raw": "15NOV09",
+          "date": "2009-11-15"
+        }
+      }
+    }
+  },
+  "employment": {
+    "final_action": {
+      "1st": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "01AUG23",
+          "date": "2023-08-01"
+        },
+        "INDIA": {
+          "raw": "01FEB23",
+          "date": "2023-02-01"
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "2nd": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01APR25",
+          "date": "2025-04-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01OCT21",
+          "date": "2021-10-01"
+        },
+        "INDIA": {
+          "raw": "01NOV13",
+          "date": "2013-11-01"
+        },
+        "MEXICO": {
+          "raw": "01APR25",
+          "date": "2025-04-01"
+        },
+        "PHILIPPINES": {
+          "raw": "01APR25",
+          "date": "2025-04-01"
+        }
+      },
+      "3rd": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "15JUN24",
+          "date": "2024-06-15"
+        },
+        "CHINA-mainland born": {
+          "raw": "22JAN22",
+          "date": "2022-01-22"
+        },
+        "INDIA": {
+          "raw": "22JAN14",
+          "date": "2014-01-22"
+        },
+        "MEXICO": {
+          "raw": "15JUN24",
+          "date": "2024-06-15"
+        },
+        "PHILIPPINES": {
+          "raw": "15AUG23",
+          "date": "2023-08-15"
+        }
+      },
+      "Other Workers": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01JUN22",
+          "date": "2022-06-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01OCT19",
+          "date": "2019-10-01"
+        },
+        "INDIA": {
+          "raw": "22JAN14",
+          "date": "2014-01-22"
+        },
+        "MEXICO": {
+          "raw": "01JUN22",
+          "date": "2022-06-01"
+        },
+        "PHILIPPINES": {
+          "raw": "01JAN22",
+          "date": "2022-01-01"
+        }
+      },
+      "4th": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        },
+        "CHINA-mainland born": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        },
+        "INDIA": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        },
+        "MEXICO": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        },
+        "PHILIPPINES": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        }
+      },
+      "Certain Religious Workers": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        },
+        "CHINA-mainland born": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        },
+        "INDIA": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        },
+        "MEXICO": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        },
+        "PHILIPPINES": {
+          "raw": "15DEC22",
+          "date": "2022-12-15"
+        }
+      },
+      "5th Unreserved (including C5, T5, I5, R5, NU, RU)": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "01JAN17",
+          "date": "2017-01-01"
+        },
+        "INDIA": {
+          "raw": "01DEC23",
+          "date": "2023-12-01"
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "5th Set Aside: Rural (20%, including NR, RR)": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "C",
+          "date": null
+        },
+        "INDIA": {
+          "raw": "C",
+          "date": null
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "5th Set Aside: High Unemployment (10%, including NH, RH)": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "C",
+          "date": null
+        },
+        "INDIA": {
+          "raw": "C",
+          "date": null
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "5th Set Aside: Infrastructure (2%, including RI)": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "C",
+          "date": null
+        },
+        "INDIA": {
+          "raw": "C",
+          "date": null
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      }
+    },
+    "dates_for_filing": {
+      "1st": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "01JUL24",
+          "date": "2024-07-01"
+        },
+        "INDIA": {
+          "raw": "01JUL24",
+          "date": "2024-07-01"
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "2nd": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "15MAR26",
+          "date": "2026-03-15"
+        },
+        "CHINA-mainland born": {
+          "raw": "01JAN23",
+          "date": "2023-01-01"
+        },
+        "INDIA": {
+          "raw": "15JAN15",
+          "date": "2015-01-15"
+        },
+        "MEXICO": {
+          "raw": "15MAR26",
+          "date": "2026-03-15"
+        },
+        "PHILIPPINES": {
+          "raw": "15MAR26",
+          "date": "2026-03-15"
+        }
+      },
+      "3rd": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01AUG24",
+          "date": "2024-08-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01APR24",
+          "date": "2024-04-01"
+        },
+        "INDIA": {
+          "raw": "15JAN15",
+          "date": "2015-01-15"
+        },
+        "MEXICO": {
+          "raw": "01AUG24",
+          "date": "2024-08-01"
+        },
+        "PHILIPPINES": {
+          "raw": "01JAN24",
+          "date": "2024-01-01"
+        }
+      },
+      "Other Workers": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01JUL22",
+          "date": "2022-07-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01OCT20",
+          "date": "2020-10-01"
+        },
+        "INDIA": {
+          "raw": "15JAN15",
+          "date": "2015-01-15"
+        },
+        "MEXICO": {
+          "raw": "01JUL22",
+          "date": "2022-07-01"
+        },
+        "PHILIPPINES": {
+          "raw": "01JUN22",
+          "date": "2022-06-01"
+        }
+      },
+      "4th": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        },
+        "INDIA": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        },
+        "MEXICO": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        },
+        "PHILIPPINES": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        }
+      },
+      "Certain Religious Workers": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        },
+        "CHINA-mainland born": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        },
+        "INDIA": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        },
+        "MEXICO": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        },
+        "PHILIPPINES": {
+          "raw": "01JAN25",
+          "date": "2025-01-01"
+        }
+      },
+      "5th Unreserved (including C5, T5, I5, R5)": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "01MAR21",
+          "date": "2021-03-01"
+        },
+        "INDIA": {
+          "raw": "01MAY24",
+          "date": "2024-05-01"
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "5th Set Aside: (Rural: NR, RR - 20%)": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "C",
+          "date": null
+        },
+        "INDIA": {
+          "raw": "C",
+          "date": null
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "5th Set Aside: (High Unemployment: NH, RH - 10%)": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "C",
+          "date": null
+        },
+        "INDIA": {
+          "raw": "C",
+          "date": null
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      },
+      "5th Set Aside: (Infrastructure: RI - 2%)": {
+        "All Chargeability Areas Except Those Listed": {
+          "raw": "C",
+          "date": null
+        },
+        "CHINA-mainland born": {
+          "raw": "C",
+          "date": null
+        },
+        "INDIA": {
+          "raw": "C",
+          "date": null
+        },
+        "MEXICO": {
+          "raw": "C",
+          "date": null
+        },
+        "PHILIPPINES": {
+          "raw": "C",
+          "date": null
+        }
+      }
+    }
+  }
+}

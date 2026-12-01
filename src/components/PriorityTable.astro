@@ -1,0 +1,58 @@
+---
+import type { TableModel } from "../lib/bulletins";
+
+interface Props {
+  model: TableModel;
+  group: "employment" | "family";
+  chart: "final_action" | "dates_for_filing";
+}
+
+const { model, group, chart } = Astro.props;
+---
+
+<div class="table-scroll">
+  <table class="bulletin-table">
+    <caption class="sr-only">{model.caption}</caption>
+    <thead>
+      <tr>
+        <th class="cat" scope="col">类别</th>
+        {
+          model.countries.map((country) => (
+            <th class={country.extra ? "col-extra" : undefined} scope="col">
+              {country.label}
+            </th>
+          ))
+        }
+      </tr>
+    </thead>
+    <tbody>
+      {
+        model.rows.map((row) => (
+          <tr>
+            <th class="cat" scope="row">
+              <span class="cat-label">{row.label}</span>
+              {row.gloss && <span class="cat-gloss">{row.gloss}</span>}
+            </th>
+            {row.cells.map((cell) => (
+              <td
+                class={cell.extra ? "col-extra" : undefined}
+                data-group={group}
+                data-chart={chart}
+                data-category={row.categoryKey}
+                data-country={cell.countryKey}
+                data-value={cell.dataValue}
+                data-status={cell.status ?? undefined}
+                data-days={cell.days == null ? undefined : String(cell.days)}
+              >
+                {cell.kind === "C" && <span class="badge-c">C 当前</span>}
+                {cell.kind === "U" && <span class="badge-u">U 不可用</span>}
+                {(cell.kind === "date" || cell.kind === "raw") && <span class="pd">{cell.text}</span>}
+                {cell.delta && <span class={`delta delta-${cell.status}`}>{cell.delta}</span>}
+              </td>
+            ))}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,43 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { site } from "../../../config/site.mjs";
+import { weekLabel } from "../../../lib/dates";
+import { newsPath, publishedNews } from "../../../lib/news";
+import { collectionLd } from "../../../lib/seo";
+
+const posts = await publishedNews("weekly");
+const title = `美国移民周报 | ${site.name}`;
+const description = "每周汇总美国移民排期、政策与 USCIS 动态。";
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "新闻", href: "/news/" },
+  { name: "周报", href: "/news/weekly/" },
+];
+const jsonLd = collectionLd(
+  "美国移民周报",
+  "/news/weekly/",
+  posts.map((post) => newsPath(post)),
+);
+---
+
+<Base title={title} description={description} crumbs={crumbs} jsonLd={[jsonLd]}>
+  <h1>美国移民周报</h1>
+  <p>{site.weeklyCadence}。系列名：油条移民周报。</p>
+  {
+    posts.length === 0 ? (
+      <p class="empty">还没有已发布的周报。</p>
+    ) : (
+      <ul class="plain">
+        {posts.map((post) => (
+          <li class="news-card">
+            <a href={newsPath(post)}>{post.data.title}</a>
+            <p class="muted">
+              {weekLabel(post.data.slug, post.data.week_start ?? null, post.data.week_end ?? null)} ·{" "}
+              {post.data.highlights?.length ?? 0} 条要点
+            </p>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</Base>
