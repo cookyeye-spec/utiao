@@ -61,6 +61,7 @@ function datesIn(bulletin) {
     if (typeof value === "string" && /^\d{4}-\d{2}-\d{2}/.test(value)) set.add(value.slice(0, 10));
   };
   add(bulletin.fetched_at);
+  add(bulletin.published_date);
   for (const group of ["family", "employment"]) {
     for (const chart of ["final_action", "dates_for_filing"]) {
       for (const category of Object.values(bulletin[group][chart])) {
@@ -209,25 +210,21 @@ function checkPage(route, bulletin, changesFile) {
     if (cell.attrs["data-status"] !== change.status) {
       fail(`${route} 状态 ${cell.attrs["data-status"]} ≠ ${change.status}`);
     }
-    if (change.days == null) {
-      if (cell.attrs["data-days"] != null) fail(`${route} 多写了天数`);
-    } else if (cell.attrs["data-days"] !== String(change.days)) {
-      fail(`${route} 天数 ${cell.attrs["data-days"]} ≠ ${change.days}`);
+    if (cell.attrs["data-text"] !== change.text_zh) {
+      fail(`${route} 变化文案 ${cell.attrs["data-text"]} ≠ ${change.text_zh}`);
     }
-    if (change.status === "unchanged" && !cell.text.includes("不变")) fail(`${route} 未写「不变」`);
-    if (change.status === "advanced") {
-      if (!cell.text.includes("▲") || !cell.text.includes("前进")) fail(`${route} 前进标记不对`);
-      if (change.days != null && !cell.text.includes(String(change.days))) {
-        fail(`${route} 没有原样写出 ${change.days} 天`);
-      }
+    if (!cell.text.includes(change.text_zh)) {
+      fail(`${route} 可见文字没有原文 ${change.text_zh}`);
     }
-    if (change.status === "retrogressed" && (!cell.text.includes("▼") || !cell.text.includes("倒退"))) {
-      fail(`${route} 倒退标记不对`);
+    if (cell.text.includes("前进") && /\d+\s*天/.test(cell.text) && !change.text_zh.includes("天")) {
+      fail(`${route} 自行把变化写成了天数`);
     }
-    if (cell.text.includes("个月")) fail(`${route} 把天数折成了「个月」`);
   }
-  if (html.includes("前进") && /前进\s*\d+\s*个月/.test(html)) {
-    fail(`${route} 出现自行折算的「前进 N 个月」`);
+  if (bulletin.published_date && !html.includes(`官方发布：${bulletin.published_date}`)) {
+    fail(`${route} 没有写出官方发布日期 ${bulletin.published_date}`);
+  }
+  if (!bulletin.published_date && html.includes("官方发布：")) {
+    fail(`${route} 在没有 published_date 时写了官方发布`);
   }
   return cells;
 }

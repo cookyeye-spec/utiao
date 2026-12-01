@@ -31,7 +31,7 @@ export const EMPLOYMENT: Category[] = [
   { label: "EB-3", gloss: "熟练工人与专业人员", keys: ["3rd"] },
   { label: "EB-3 其他工人", gloss: "非熟练工人", keys: ["Other Workers"] },
   { label: "EB-4", gloss: "特殊移民", keys: ["4th"] },
-  { label: "EB-4", gloss: "宗教工作者", full: "EB-4 宗教工作者", keys: ["Certain Religious Workers"] },
+  { label: "EB-4 宗教工作者", gloss: "", keys: ["Certain Religious Workers"] },
   {
     label: "EB-5 未预留",
     gloss: "",

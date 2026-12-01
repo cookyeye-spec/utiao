@@ -57,7 +57,8 @@ const colorStyle = [
 <html lang={site.lang} style={colorStyle}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
@@ -93,18 +94,27 @@ const colorStyle = [
       )
     }
   </head>
-  <body>
+<body class:list={[site.countries.desktop === "all" && "countries-desktop-all"]}>
     <Header />
     <main class={wide ? "wrap wrap-wide" : "wrap wrap-narrow"} id="main">
       {
         crumbs.length > 0 && (
           <nav class="crumbs" aria-label="面包屑">
             <ol>
-              {crumbs.map((crumb, index) => (
-                <li>
-                  {index < crumbs.length - 1 ? <a href={crumb.href}>{crumb.name}</a> : <span>{crumb.name}</span>}
-                </li>
-              ))}
+              {
+                crumbs.map((crumb, index) => {
+                  const parent = index === crumbs.length - 2;
+                  return (
+                    <li class:list={[parent && "crumb-parent", index === crumbs.length - 1 && "crumb-current"]}>
+                      {index < crumbs.length - 1 ? (
+                        <a href={crumb.href}>{parent ? `‹ ${crumb.name}` : crumb.name}</a>
+                      ) : (
+                        <span>{crumb.name}</span>
+                      )}
+                    </li>
+                  );
+                })
+              }
             </ol>
           </nav>
         )

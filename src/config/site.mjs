@@ -6,7 +6,9 @@
 export const site = {
   name: "油条网",
   fullName: "油条网 · 美国移民排期中文站",
-  logoText: "油条",
+  logoText: "油条网",
+  // 顶栏小字。长名称用 fullName。
+  tagline: "美国移民排期中文站",
   domainLabel: "utiao",
   slogan: "每月排期，一条一条讲清楚。",
   url: "https://utiao.com",
@@ -23,8 +25,12 @@ export const site = {
   homepage: "current-month",
   // 默认打开最终裁定日（表A），不跟随 USCIS 当月指定自动切换。
   defaultChart: "final",
-  // 默认只显示中国大陆 + 其他国家。
-  defaultCountries: ["china", "row"],
+  // 已定：手机、平板两列（中国大陆 + 其他国家，可展开）；桌面 ≥1024 默认 5 国，中国大陆列高亮。
+  countries: {
+    phone: "compact",
+    tablet: "compact",
+    desktop: "all",
+  },
   // 表格里的日期用 ISO：2021-01-01。
   tableDateFormat: "iso",
   // 只做简体，不输出 hreflang。

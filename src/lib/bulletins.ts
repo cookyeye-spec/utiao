@@ -18,6 +18,9 @@ export interface UscisChart {
 
 export interface Bulletin {
   month: string;
+  published_date?: string | null;
+  published_date_source?: string | null;
+  issue?: string | null;
   source_url: string;
   fetched_at: string;
   source_file?: string;
@@ -35,6 +38,7 @@ export interface ChangeCell {
   days: number | null;
   months_approx: number | null;
   status: string;
+  text_zh?: string;
 }
 
 export interface ChangesFile {
@@ -136,6 +140,12 @@ function validateBulletin(bulletin: Bulletin) {
   if (!/^\d{4}-\d{2}-\d{2}/.test(bulletin.fetched_at ?? "")) {
     throw new Error(`${bulletin.month} 缺少 fetched_at`);
   }
+  if (
+    bulletin.published_date != null &&
+    !/^\d{4}-\d{2}-\d{2}$/.test(bulletin.published_date)
+  ) {
+    throw new Error(`${bulletin.month} 的 published_date 不是 YYYY-MM-DD`);
+  }
   for (const group of GROUPS) {
     for (const chart of CHARTS) {
       const table = bulletin[group]?.[chart];
@@ -194,6 +204,9 @@ function assertChangesAlign(bulletin: Bulletin, changes: ChangesFile) {
           if (!change) throw new Error(`对比文件缺少 ${where}`);
           if (change.new_raw !== cell.raw || (change.new_date ?? null) !== (cell.date ?? null)) {
             throw new Error(`对比文件与排期不一致：${where}`);
+          }
+          if (typeof change.text_zh !== "string" || change.text_zh.length === 0) {
+            throw new Error(`对比文件缺少 text_zh：${where}`);
           }
           statusCounts[change.status] = (statusCounts[change.status] ?? 0) + 1;
         }
@@ -276,7 +289,9 @@ export function neighbors(id: string): { prev: LoadedMonth | null; next: LoadedM
 }
 
 export function bulletinMeta(loaded: LoadedMonth): string {
-  const parts = [`本站更新：${loaded.bulletin.fetched_at.slice(0, 10)}`];
+  const parts: string[] = [];
+  if (loaded.bulletin.published_date) parts.push(`官方发布：${loaded.bulletin.published_date}`);
+  parts.push(`本站更新：${loaded.bulletin.fetched_at.slice(0, 10)}`);
   if (loaded.uscis) {
     parts.push(
       `USCIS 本月职业类用 ${chartShort(loaded.uscis.employment)}，亲属类用 ${chartShort(loaded.uscis.family)}`,
@@ -356,7 +371,7 @@ export function buildTable(
         dataValue: value.dataValue,
         status: change?.status ?? null,
         days: change?.days ?? null,
-        delta: change ? deltaText(change.status, change.days) : null,
+        delta: change?.text_zh ?? null,
       };
     }),
   }));
@@ -403,21 +418,10 @@ function untilText(cell: ChangeCell): string {
 }
 
 function formatHighlight(item: FlatChange): string {
-  const phrase =
-    item.cell.status === "unchanged"
-      ? "不变"
-      : item.cell.status === "advanced"
-        ? item.cell.days == null
-          ? "前进"
-          : `前进 ${item.cell.days} 天`
-        : item.cell.status === "retrogressed"
-          ? item.cell.days == null
-            ? "倒退"
-            : `倒退 ${item.cell.days} 天`
-          : "状态变化";
+  const phrase = item.cell.text_zh ?? "";
   const arrow =
-    item.cell.status === "advanced" ? "▲" : item.cell.status === "retrogressed" ? "▼" : item.cell.status === "unchanged" ? "—" : "↔";
-  return `${categoryLabel(item.group, item.categoryKey)} ${countryLabel(item.countryKey)} ${chartShort(item.chart)} ${arrow} ${phrase}，至 ${untilText(item.cell)}`;
+    item.cell.status === "advanced" ? "▲ " : item.cell.status === "retrogressed" ? "▼ " : "";
+  return `${categoryLabel(item.group, item.categoryKey)} ${countryLabel(item.countryKey)} ${chartShort(item.chart)} ${arrow}${phrase}，至 ${untilText(item.cell)}`;
 }
 
 export function highlightsFor(loaded: LoadedMonth): Highlight[] {
@@ -457,15 +461,8 @@ function cellText(cell: Cell | undefined): string {
 }
 
 function shortChange(change: ChangeCell | null): string {
-  if (!change) return "";
-  if (change.status === "unchanged") return "（不变）";
-  if (change.status === "advanced") {
-    return change.days == null ? "（前进）" : `（前进 ${change.days} 天）`;
-  }
-  if (change.status === "retrogressed") {
-    return change.days == null ? "（倒退）" : `（倒退 ${change.days} 天）`;
-  }
-  return "（状态变化）";
+  if (!change?.text_zh) return "";
+  return `（${change.text_zh}）`;
 }
 
 export function archiveBlurb(loaded: LoadedMonth): string {

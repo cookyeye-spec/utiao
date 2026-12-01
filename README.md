@@ -31,8 +31,8 @@
 
 ## 加上下一个月
 
-1. 放入 `data/bulletin-YYYY-MM.json`，结构和现有文件相同：`month`、`source_url`、`fetched_at`、`family`、`employment`。不要手改里面的日期。
-2. 如果有和上一月的对比，放入 `data/changes-YYYY-MM.json`。页面只读 `status` 和 `days`，不自己算前进了多久。`month` 必须和文件名一致，每一格的 `new_raw` / `new_date` 必须和当月 bulletin 相同。
+1. 放入 `data/bulletin-YYYY-MM.json`。沿用现有字段：`month`、`published_date`（`YYYY-MM-DD` 或 `null`）、`source_url`、`fetched_at`、`family`、`employment`。页面用 `published_date` 写「官方发布」；为 `null` 时不写。不要手改日期。
+2. 如果有和上一月的对比，放入 `data/changes-YYYY-MM.json`。每一格要有 `text_zh`（例如「前进 1 个月」「不变」）。页面原样显示这句，不自己换算。`new_raw` / `new_date` 必须和当月 bulletin 相同。
 3. 如果 USCIS 已指定当月用哪张表，放入 `data/uscis-filing-chart-YYYY-MM.json`（`family`、`employment` 取 `final_action` 或 `dates_for_filing`，并带 `source_url`）。没有这份文件时，用 bulletin 里的 `uscis_filing_chart`。两份都没有，页面就不写 USCIS 那一句。
 4. 运行 `npm run build`。首页会自动改到最新的 `YYYY-MM`。
 
@@ -49,7 +49,7 @@
 
 ## 偏好
 
-站名以外、规格里当时还没拍板的默认值都在 [`src/config/site.mjs`](src/config/site.mjs)：默认表A、默认国家、配色、邮箱、周报节奏、统计 token。统计 token 为空时不插入脚本。
+站名以外的默认值都在 [`src/config/site.mjs`](src/config/site.mjs)。国家列已定：手机和平板默认中国大陆 + 其他国家，桌面（≥1024px）默认 5 国，中国大陆列浅底高亮。统计 token 为空时不插入脚本。
 
 ## 这一版没有做
 

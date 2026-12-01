@@ -1,58 +1,116 @@
 ---
-import type { TableModel } from "../lib/bulletins";
+import { CHINA } from "../lib/categories";
+import type { TableModel, ViewCell } from "../lib/bulletins";
 
-interface Props {
+interface Section {
+  title: string;
+  anchor: string;
   model: TableModel;
   group: "employment" | "family";
-  chart: "final_action" | "dates_for_filing";
 }
 
-const { model, group, chart } = Astro.props;
+interface Props {
+  sections: Section[];
+  chart: "final_action" | "dates_for_filing";
+  tableId: string;
+}
+
+const { sections, chart, tableId } = Astro.props;
+const countries = sections[0]?.model.countries ?? [];
+
+function deltaShown(cell: ViewCell): { cls: string; html: "plain" | "unchanged"; text: string } | null {
+  if (!cell.delta) return null;
+  if (cell.delta === "不变" || cell.status === "unchanged") {
+    return { cls: "unchanged", html: "unchanged", text: cell.delta };
+  }
+  if (cell.status === "advanced" || cell.delta.startsWith("前进")) {
+    return { cls: "advanced", html: "plain", text: `▲ ${cell.delta}` };
+  }
+  if (cell.status === "retrogressed" || cell.delta.startsWith("倒退")) {
+    return { cls: "retrogressed", html: "plain", text: `▼ ${cell.delta}` };
+  }
+  return { cls: "status", html: "plain", text: cell.delta };
+}
 ---
 
 <div class="table-scroll">
-  <table class="bulletin-table">
-    <caption class="sr-only">{model.caption}</caption>
+  <table class="bulletin-table" id={tableId}>
+    <caption class="sr-only">{sections.map((section) => section.model.caption).join("；")}</caption>
     <thead>
       <tr>
         <th class="cat" scope="col">类别</th>
         {
-          model.countries.map((country) => (
-            <th class={country.extra ? "col-extra" : undefined} scope="col">
+          countries.map((country) => (
+            <th
+              class:list={[country.key === CHINA && "col-china", country.extra && "col-extra"]}
+              scope="col"
+            >
               {country.label}
             </th>
           ))
         }
       </tr>
     </thead>
-    <tbody>
-      {
-        model.rows.map((row) => (
-          <tr>
-            <th class="cat" scope="row">
-              <span class="cat-label">{row.label}</span>
-              {row.gloss && <span class="cat-gloss">{row.gloss}</span>}
-            </th>
-            {row.cells.map((cell) => (
-              <td
-                class={cell.extra ? "col-extra" : undefined}
-                data-group={group}
-                data-chart={chart}
-                data-category={row.categoryKey}
-                data-country={cell.countryKey}
-                data-value={cell.dataValue}
-                data-status={cell.status ?? undefined}
-                data-days={cell.days == null ? undefined : String(cell.days)}
+    {
+      sections.map((section) => (
+        <tbody>
+          <tr class="section-head" id={section.anchor}>
+            <th class="cat" scope="col">{section.title}</th>
+            {countries.map((country) => (
+              <th
+                class:list={[country.key === CHINA && "col-china", country.extra && "col-extra"]}
+                scope="col"
               >
-                {cell.kind === "C" && <span class="badge-c">C 当前</span>}
-                {cell.kind === "U" && <span class="badge-u">U 不可用</span>}
-                {(cell.kind === "date" || cell.kind === "raw") && <span class="pd">{cell.text}</span>}
-                {cell.delta && <span class={`delta delta-${cell.status}`}>{cell.delta}</span>}
-              </td>
+                {country.label}
+              </th>
             ))}
           </tr>
-        ))
-      }
-    </tbody>
+          {section.model.rows.map((row) => (
+            <tr>
+              <th class="cat" scope="row">
+                <span class="cat-label">{row.label}</span>
+                {row.gloss && <span class="cat-gloss">{row.gloss}</span>}
+              </th>
+              {row.cells.map((cell) => {
+                const delta = deltaShown(cell);
+                return (
+                  <td
+                    class:list={[cell.countryKey === CHINA && "col-china", cell.extra && "col-extra"]}
+                    data-group={section.group}
+                    data-chart={chart}
+                    data-category={row.categoryKey}
+                    data-country={cell.countryKey}
+                    data-value={cell.dataValue}
+                    data-status={cell.status ?? undefined}
+                    data-text={cell.delta ?? undefined}
+                  >
+                    {cell.kind === "C" && (
+                      <span class="badge-c" title="C 当前" aria-label="C 当前">
+                        <span class="badge-full">C 当前</span>
+                        <span class="badge-short" aria-hidden="true">C</span>
+                      </span>
+                    )}
+                    {cell.kind === "U" && (
+                      <span class="badge-u" title="U 不可用" aria-label="U 不可用">
+                        <span class="badge-full">U 不可用</span>
+                        <span class="badge-short" aria-hidden="true">U</span>
+                      </span>
+                    )}
+                    {(cell.kind === "date" || cell.kind === "raw") && <span class="pd">{cell.text}</span>}
+                    {delta?.html === "unchanged" && (
+                      <span class="delta delta-unchanged" aria-label="不变">
+                        <span aria-hidden="true">—</span>
+                        <span class="delta-word"> 不变</span>
+                      </span>
+                    )}
+                    {delta?.html === "plain" && <span class={`delta delta-${delta.cls}`}>{delta.text}</span>}
+                  </td>
+                );
+              })}
+            </tr>
+          ))}
+        </tbody>
+      ))
+    }
   </table>
 </div>

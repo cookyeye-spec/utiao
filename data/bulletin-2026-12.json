@@ -1,7 +1,10 @@
 {
   "month": "2026-12",
+  "published_date": "2026-11-13",
+  "published_date_source": "bulletin page sign-off line 'CA/VO: November 13, 2026' (Bureau of Consular Affairs, Visa Office) at the end of the official travel.state.gov bulletin text; date printed on the bulletin, not a web-posting timestamp",
+  "issue": "Number 21, Volume XI",
   "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
-  "fetched_at": "2026-12-01T06:00:05+00:00",
+  "fetched_at": "2026-12-01T07:04:55+00:00",
   "source_file": "raw/dec.html",
   "fetch_note": "parsed from a browser-saved copy of source_url; fetched_at is parse time",
   "uscis_filing_chart": {

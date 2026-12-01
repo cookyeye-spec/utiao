@@ -20,6 +20,7 @@ const description = homeDescription(loaded);
 
 <Base title={title} description={description} wide jsonLd={[datasetLd(loaded)]}>
   <BulletinView loaded={loaded} prev={prev} next={next} showKicker permanentLink />
+  <div class="home-extra">
   <section class="prose-block">
     <h2>最新新闻</h2>
     {
@@ -37,4 +38,5 @@ const description = homeDescription(loaded);
       经验文章还在整理。可以先看<a href="/sources/">表A和表B的说明</a>。
     </p>
   </section>
+  </div>
 </Base>

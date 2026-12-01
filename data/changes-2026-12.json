@@ -16,7 +16,8 @@
             "new_date": "2021-01-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "22JAN21",
@@ -25,7 +26,8 @@
             "new_date": "2021-01-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "22JAN21",
@@ -34,7 +36,8 @@
             "new_date": "2021-01-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "22SEP08",
@@ -43,7 +46,8 @@
             "new_date": "2008-09-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01NOV13",
@@ -52,7 +56,8 @@
             "new_date": "2013-11-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "F2A": {
@@ -63,7 +68,8 @@
             "new_date": "2026-11-22",
             "days": 31,
             "months_approx": 1.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 1 个月"
           },
           "CHINA-mainland born": {
             "old_raw": "22OCT26",
@@ -72,7 +78,8 @@
             "new_date": "2026-11-22",
             "days": 31,
             "months_approx": 1.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 1 个月"
           },
           "INDIA": {
             "old_raw": "22OCT26",
@@ -81,7 +88,8 @@
             "new_date": "2026-11-22",
             "days": 31,
             "months_approx": 1.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 1 个月"
           },
           "MEXICO": {
             "old_raw": "22APR26",
@@ -90,7 +98,8 @@
             "new_date": "2026-05-22",
             "days": 30,
             "months_approx": 1.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 1 个月"
           },
           "PHILIPPINES": {
             "old_raw": "22OCT26",
@@ -99,7 +108,8 @@
             "new_date": "2026-11-22",
             "days": 31,
             "months_approx": 1.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 1 个月"
           }
         },
         "F2B": {
@@ -110,7 +120,8 @@
             "new_date": "2020-08-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "22AUG20",
@@ -119,7 +130,8 @@
             "new_date": "2020-08-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "22AUG20",
@@ -128,7 +140,8 @@
             "new_date": "2020-08-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "15MAY10",
@@ -137,7 +150,8 @@
             "new_date": "2010-05-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01OCT13",
@@ -146,7 +160,8 @@
             "new_date": "2013-10-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "F3": {
@@ -157,7 +172,8 @@
             "new_date": "2015-10-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "22OCT15",
@@ -166,7 +182,8 @@
             "new_date": "2015-10-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "22OCT15",
@@ -175,7 +192,8 @@
             "new_date": "2015-10-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "15JUL01",
@@ -184,7 +202,8 @@
             "new_date": "2002-07-15",
             "days": 365,
             "months_approx": 12.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 12 个月"
           },
           "PHILIPPINES": {
             "old_raw": "22JUL06",
@@ -193,7 +212,8 @@
             "new_date": "2006-08-01",
             "days": 10,
             "months_approx": 0.3,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 10 天"
           }
         },
         "F4": {
@@ -204,7 +224,8 @@
             "new_date": "2012-10-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "22OCT12",
@@ -213,7 +234,8 @@
             "new_date": "2012-10-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "15DEC06",
@@ -222,7 +244,8 @@
             "new_date": "2007-02-15",
             "days": 62,
             "months_approx": 2.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 2 个月"
           },
           "MEXICO": {
             "old_raw": "22APR01",
@@ -231,7 +254,8 @@
             "new_date": "2001-04-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "15MAY08",
@@ -240,7 +264,8 @@
             "new_date": "2009-05-15",
             "days": 365,
             "months_approx": 12.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 12 个月"
           }
         }
       },
@@ -253,7 +278,8 @@
             "new_date": "2021-02-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01FEB21",
@@ -262,7 +288,8 @@
             "new_date": "2021-02-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01FEB21",
@@ -271,7 +298,8 @@
             "new_date": "2021-02-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "01DEC08",
@@ -280,7 +308,8 @@
             "new_date": "2008-12-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "22APR15",
@@ -289,7 +318,8 @@
             "new_date": "2015-04-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "F2A": {
@@ -300,7 +330,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "C",
@@ -309,7 +340,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "C",
@@ -318,7 +350,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -327,7 +360,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -336,7 +370,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "F2B": {
@@ -347,7 +382,8 @@
             "new_date": "2020-09-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01SEP20",
@@ -356,7 +392,8 @@
             "new_date": "2020-09-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01SEP20",
@@ -365,7 +402,8 @@
             "new_date": "2020-09-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "22MAR11",
@@ -374,7 +412,8 @@
             "new_date": "2011-03-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01OCT14",
@@ -383,7 +422,8 @@
             "new_date": "2014-10-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "F3": {
@@ -394,7 +434,8 @@
             "new_date": "2015-11-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01NOV15",
@@ -403,7 +444,8 @@
             "new_date": "2015-11-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01NOV15",
@@ -412,7 +454,8 @@
             "new_date": "2015-11-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "01DEC02",
@@ -421,7 +464,8 @@
             "new_date": "2002-12-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "22OCT06",
@@ -430,7 +474,8 @@
             "new_date": "2006-10-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "F4": {
@@ -441,7 +486,8 @@
             "new_date": "2012-11-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01NOV12",
@@ -450,7 +496,8 @@
             "new_date": "2012-11-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01FEB07",
@@ -459,7 +506,8 @@
             "new_date": "2007-08-15",
             "days": 195,
             "months_approx": 6.4,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 6 个月 14 天"
           },
           "MEXICO": {
             "old_raw": "30APR01",
@@ -468,7 +516,8 @@
             "new_date": "2001-04-30",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "22MAR09",
@@ -477,7 +526,8 @@
             "new_date": "2009-11-15",
             "days": 238,
             "months_approx": 7.8,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 7 个月 24 天"
           }
         }
       }
@@ -492,7 +542,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01AUG23",
@@ -501,7 +552,8 @@
             "new_date": "2023-08-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01FEB23",
@@ -510,7 +562,8 @@
             "new_date": "2023-02-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -519,7 +572,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -528,7 +582,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "2nd": {
@@ -539,7 +594,8 @@
             "new_date": "2025-04-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01OCT21",
@@ -548,7 +604,8 @@
             "new_date": "2021-10-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01NOV13",
@@ -557,7 +614,8 @@
             "new_date": "2013-11-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "01APR25",
@@ -566,7 +624,8 @@
             "new_date": "2025-04-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01APR25",
@@ -575,7 +634,8 @@
             "new_date": "2025-04-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "3rd": {
@@ -586,7 +646,8 @@
             "new_date": "2024-06-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "22JAN22",
@@ -595,7 +656,8 @@
             "new_date": "2022-01-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "22JAN14",
@@ -604,7 +666,8 @@
             "new_date": "2014-01-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "15JUN24",
@@ -613,7 +676,8 @@
             "new_date": "2024-06-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "15AUG23",
@@ -622,7 +686,8 @@
             "new_date": "2023-08-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "Other Workers": {
@@ -633,7 +698,8 @@
             "new_date": "2022-06-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01OCT19",
@@ -642,7 +708,8 @@
             "new_date": "2019-10-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "22JAN14",
@@ -651,7 +718,8 @@
             "new_date": "2014-01-22",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "01JUN22",
@@ -660,7 +728,8 @@
             "new_date": "2022-06-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01JAN22",
@@ -669,7 +738,8 @@
             "new_date": "2022-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "4th": {
@@ -680,7 +750,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "15DEC22",
@@ -689,7 +760,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "15DEC22",
@@ -698,7 +770,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "15DEC22",
@@ -707,7 +780,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "15DEC22",
@@ -716,7 +790,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "Certain Religious Workers": {
@@ -727,7 +802,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "15DEC22",
@@ -736,7 +812,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "15DEC22",
@@ -745,7 +822,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "15DEC22",
@@ -754,7 +832,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "15DEC22",
@@ -763,7 +842,8 @@
             "new_date": "2022-12-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "5th Unreserved (including C5, T5, I5, R5, NU, RU)": {
@@ -774,7 +854,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01DEC16",
@@ -783,7 +864,8 @@
             "new_date": "2017-01-01",
             "days": 31,
             "months_approx": 1.0,
-            "status": "advanced"
+            "status": "advanced",
+            "text_zh": "前进 1 个月"
           },
           "INDIA": {
             "old_raw": "01DEC23",
@@ -792,7 +874,8 @@
             "new_date": "2023-12-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -801,7 +884,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -810,7 +894,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "5th Set Aside: Rural (20%, including NR, RR)": {
@@ -821,7 +906,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "C",
@@ -830,7 +916,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "C",
@@ -839,7 +926,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -848,7 +936,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -857,7 +946,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "5th Set Aside: High Unemployment (10%, including NH, RH)": {
@@ -868,7 +958,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "C",
@@ -877,7 +968,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "C",
@@ -886,7 +978,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -895,7 +988,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -904,7 +998,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "5th Set Aside: Infrastructure (2%, including RI)": {
@@ -915,7 +1010,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "C",
@@ -924,7 +1020,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "C",
@@ -933,7 +1030,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -942,7 +1040,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -951,7 +1050,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         }
       },
@@ -964,7 +1064,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01JUL24",
@@ -973,7 +1074,8 @@
             "new_date": "2024-07-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01JUL24",
@@ -982,7 +1084,8 @@
             "new_date": "2024-07-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -991,7 +1094,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -1000,7 +1104,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "2nd": {
@@ -1011,7 +1116,8 @@
             "new_date": "2026-03-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01JAN23",
@@ -1020,7 +1126,8 @@
             "new_date": "2023-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "15JAN15",
@@ -1029,7 +1136,8 @@
             "new_date": "2015-01-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "15MAR26",
@@ -1038,7 +1146,8 @@
             "new_date": "2026-03-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "15MAR26",
@@ -1047,7 +1156,8 @@
             "new_date": "2026-03-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "3rd": {
@@ -1058,7 +1168,8 @@
             "new_date": "2024-08-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01APR24",
@@ -1067,7 +1178,8 @@
             "new_date": "2024-04-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "15JAN15",
@@ -1076,7 +1188,8 @@
             "new_date": "2015-01-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "01AUG24",
@@ -1085,7 +1198,8 @@
             "new_date": "2024-08-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01JAN24",
@@ -1094,7 +1208,8 @@
             "new_date": "2024-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "Other Workers": {
@@ -1105,7 +1220,8 @@
             "new_date": "2022-07-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01OCT20",
@@ -1114,7 +1230,8 @@
             "new_date": "2020-10-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "15JAN15",
@@ -1123,7 +1240,8 @@
             "new_date": "2015-01-15",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "01JUL22",
@@ -1132,7 +1250,8 @@
             "new_date": "2022-07-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01JUN22",
@@ -1141,7 +1260,8 @@
             "new_date": "2022-06-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "4th": {
@@ -1152,7 +1272,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01JAN25",
@@ -1161,7 +1282,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01JAN25",
@@ -1170,7 +1292,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "01JAN25",
@@ -1179,7 +1302,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01JAN25",
@@ -1188,7 +1312,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "Certain Religious Workers": {
@@ -1199,7 +1324,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01JAN25",
@@ -1208,7 +1334,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01JAN25",
@@ -1217,7 +1344,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "01JAN25",
@@ -1226,7 +1354,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "01JAN25",
@@ -1235,7 +1364,8 @@
             "new_date": "2025-01-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "5th Unreserved (including C5, T5, I5, R5)": {
@@ -1246,7 +1376,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "01MAR21",
@@ -1255,7 +1386,8 @@
             "new_date": "2021-03-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "01MAY24",
@@ -1264,7 +1396,8 @@
             "new_date": "2024-05-01",
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -1273,7 +1406,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -1282,7 +1416,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "5th Set Aside: (Rural: NR, RR - 20%)": {
@@ -1293,7 +1428,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "C",
@@ -1302,7 +1438,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "C",
@@ -1311,7 +1448,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -1320,7 +1458,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -1329,7 +1468,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "5th Set Aside: (High Unemployment: NH, RH - 10%)": {
@@ -1340,7 +1480,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "C",
@@ -1349,7 +1490,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "C",
@@ -1358,7 +1500,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -1367,7 +1510,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -1376,7 +1520,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         },
         "5th Set Aside: (Infrastructure: RI - 2%)": {
@@ -1387,7 +1532,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "CHINA-mainland born": {
             "old_raw": "C",
@@ -1396,7 +1542,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "INDIA": {
             "old_raw": "C",
@@ -1405,7 +1552,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "MEXICO": {
             "old_raw": "C",
@@ -1414,7 +1562,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           },
           "PHILIPPINES": {
             "old_raw": "C",
@@ -1423,7 +1572,8 @@
             "new_date": null,
             "days": null,
             "months_approx": null,
-            "status": "unchanged"
+            "status": "unchanged",
+            "text_zh": "不变"
           }
         }
       }

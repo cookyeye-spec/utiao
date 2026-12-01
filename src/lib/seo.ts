@@ -19,7 +19,7 @@ export function orgGraph() {
         "@type": "Organization",
         "@id": `${site.url}/#organization`,
         name: site.name,
-        alternateName: [site.domainLabel, site.logoText],
+        alternateName: [site.domainLabel, site.fullName],
         url: `${site.url}/`,
         logo: {
           "@type": "ImageObject",
@@ -66,6 +66,7 @@ export function datasetLd(loaded: LoadedMonth) {
     inLanguage: site.lang,
     temporalCoverage: loaded.id,
     dateModified: loaded.bulletin.fetched_at,
+    ...(loaded.bulletin.published_date ? { datePublished: loaded.bulletin.published_date } : {}),
     isBasedOn: loaded.bulletin.source_url,
     creator: { "@id": `${site.url}/#organization` },
     isAccessibleForFree: true,

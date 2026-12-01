@@ -1,4 +1,5 @@
 ---
+import { site } from "../config/site.mjs";
 import {
   buildTable,
   bulletinH1,
@@ -21,15 +22,52 @@ interface Props {
 const { loaded, prev, next, showKicker = false, permanentLink = false } = Astro.props;
 const label = monthLabel(loaded.id);
 const highlights = highlightsFor(loaded);
-const employmentFinal = buildTable(loaded, "employment", "final_action");
-const employmentFiling = buildTable(loaded, "employment", "dates_for_filing");
-const familyFinal = buildTable(loaded, "family", "final_action");
-const familyFiling = buildTable(loaded, "family", "dates_for_filing");
 const uscis = loaded.uscis;
+const desktopAll = site.countries.desktop === "all";
+const finalSections = [
+  {
+    title: "职业移民",
+    anchor: "eb",
+    model: buildTable(loaded, "employment", "final_action"),
+    group: "employment" as const,
+  },
+  {
+    title: "亲属移民",
+    anchor: "family",
+    model: buildTable(loaded, "family", "final_action"),
+    group: "family" as const,
+  },
+];
+const filingSections = [
+  {
+    title: "职业移民",
+    anchor: "eb-filing",
+    model: buildTable(loaded, "employment", "dates_for_filing"),
+    group: "employment" as const,
+  },
+  {
+    title: "亲属移民",
+    anchor: "family-filing",
+    model: buildTable(loaded, "family", "dates_for_filing"),
+    group: "family" as const,
+  },
+];
+
+function uscisMark(chart: "final_action" | "dates_for_filing"): string | null {
+  if (!uscis) return null;
+  const employment = uscis.employment === chart;
+  const family = uscis.family === chart;
+  if (employment && family) return "USCIS 本月用";
+  if (employment) return "USCIS 职业";
+  if (family) return "USCIS 亲属";
+  return null;
+}
+const finalMark = uscisMark("final_action");
+const filingMark = uscisMark("dates_for_filing");
 ---
 
 <div class="page-head">
-  {showKicker && <p class="kicker">美国移民排期中文站</p>}
+  {showKicker && <p class="kicker">{site.tagline}</p>}
   <h1>{bulletinH1(loaded.id)}</h1>
   <p class="meta-line">{bulletinMeta(loaded)}</p>
   {
@@ -42,8 +80,8 @@ const uscis = loaded.uscis;
   }
   <p>
     下面是{label}职业移民（EB-1 至 EB-5）和亲属移民（F1 至 F4）的最终裁定日（表A，Final
-    Action Dates）与递件日（表B，Dates for Filing）。默认列出中国大陆和其他国家（All
-    Chargeability），可展开印度、墨西哥、菲律宾。
+    Action Dates）与递件日（表B，Dates for Filing）。手机上先看中国大陆和其他国家（All
+    Chargeability），宽屏列出印度、墨西哥、菲律宾。
   </p>
 </div>
 
@@ -54,65 +92,54 @@ const uscis = loaded.uscis;
   </ul>
 </section>
 
-<div class="bulletin">
-  <span id="final" class="anchor"></span>
-  <span id="filing" class="anchor"></span>
+<div class:list={["bulletin", desktopAll && "countries-desktop-all"]}>
+  <input class="chart-radio" id="chart-final" type="radio" name="chart" checked />
+  <input class="chart-radio" id="chart-filing" type="radio" name="chart" />
   <input class="all-countries" id="all-countries" type="checkbox" />
   <div class="toolbar">
-    <div class="tabs">
-      <a data-tab="final" href="#final" aria-current="true">最终裁定日（表A）</a>
-      <a data-tab="filing" href="#filing">递件日（表B）</a>
+    <div class="segments" role="group" aria-label="表A或表B">
+      <label for="chart-final">
+        表A 最终裁定日
+        {finalMark && <span class="uscis-mark">{finalMark}</span>}
+      </label>
+      <label for="chart-filing">
+        表B 递件日
+        {filingMark && <span class="uscis-mark">{filingMark}</span>}
+      </label>
     </div>
-    <label class="country-btn" for="all-countries">
-      <span class="label-show">显示全部国家</span>
-      <span class="label-hide">只看中国大陆和其他国家</span>
-    </label>
-    <p class="scroll-hint">左右滑动可看印度、墨西哥和菲律宾。类别列会停在左侧。</p>
-    <p class="jumps">
-      <a href="#eb">职业移民</a>
-      <a href="#family">亲属移民</a>
-    </p>
+    <div class="country-row">
+      <p class="showing showing-compact">显示：中国大陆 + 其他国家</p>
+      <p class="showing showing-all">显示：中国大陆、印度、墨西哥、菲律宾、其他国家</p>
+      <label class="country-btn" for="all-countries">
+        <span class="label-expand">全部国家（5）</span>
+        <span class="label-collapse">只看中国大陆 + 其他国家</span>
+      </label>
+    </div>
+    <p class="scroll-hint">← 左右滑动查看更多国家 →</p>
   </div>
-  <div class="table-block">
-    <section id="eb">
-      <h2>职业移民（EB）</h2>
-      <div class="panel-final" data-chart="final_action">
-        <PriorityTable model={employmentFinal} group="employment" chart="final_action" />
-      </div>
-      <div class="panel-filing" data-chart="dates_for_filing">
-        <PriorityTable model={employmentFiling} group="employment" chart="dates_for_filing" />
-      </div>
-    </section>
-    <section id="family">
-      <h2>亲属移民（F）</h2>
-      <div class="panel-final" data-chart="final_action">
-        <PriorityTable model={familyFinal} group="family" chart="final_action" />
-      </div>
-      <div class="panel-filing" data-chart="dates_for_filing">
-        <PriorityTable model={familyFiling} group="family" chart="dates_for_filing" />
-      </div>
-    </section>
-    <div class="source-block">
-      <p>
-        来源：<a href={loaded.bulletin.source_url} rel="noopener noreferrer">美国国务院 Visa Bulletin（{label}）</a>
-      </p>
-      {
-        uscis && (
-          <p>
-            USCIS 本月指定使用：职业类 {chartShort(uscis.employment)}，亲属类 {chartShort(uscis.family)}。
-            <a href={uscis.source_url} rel="noopener noreferrer">
-              USCIS 公告
-            </a>
-          </p>
-        )
-      }
-      {
-        uscis?.uscis_page_last_updated && (
-          <p>USCIS 页面标注更新：{uscis.uscis_page_last_updated}</p>
-        )
-      }
-      {uscis?.note && <p>{uscis.note}</p>}
+  <div class="panels">
+    <div class="panel-final" data-chart="final_action">
+      <PriorityTable sections={finalSections} chart="final_action" tableId="final" />
     </div>
+    <div class="panel-filing" data-chart="dates_for_filing">
+      <PriorityTable sections={filingSections} chart="dates_for_filing" tableId="filing" />
+    </div>
+  </div>
+  <div class="source-block">
+    <p class="legend">C = 当前，无需排队；U = 本月不可用。</p>
+    <p>
+      来源：<a href={loaded.bulletin.source_url} rel="noopener noreferrer">美国国务院 Visa Bulletin（{label}）</a>
+    </p>
+    {
+      uscis && (
+        <p>
+          USCIS 本月指定使用：职业类 {chartShort(uscis.employment)}，亲属类 {chartShort(uscis.family)}。
+          <a href={uscis.source_url} rel="noopener noreferrer">USCIS 公告</a>
+        </p>
+      )
+    }
+    {uscis?.uscis_page_last_updated && <p>USCIS 页面标注更新：{uscis.uscis_page_last_updated}</p>}
+    {uscis?.note && <p>{uscis.note}</p>}
   </div>
   <nav class="prevnext" aria-label="其他月份">
     {
