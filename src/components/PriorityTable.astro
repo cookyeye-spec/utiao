@@ -36,21 +36,6 @@ function deltaShown(cell: ViewCell): { cls: string; html: "plain" | "unchanged";
 <div class="table-scroll">
   <table class="bulletin-table" id={tableId}>
     <caption class="sr-only">{sections.map((section) => section.model.caption).join("；")}</caption>
-    <thead>
-      <tr>
-        <th class="cat" scope="col">类别</th>
-        {
-          countries.map((country) => (
-            <th
-              class:list={[country.key === CHINA && "col-china", country.extra && "col-extra"]}
-              scope="col"
-            >
-              {country.label}
-            </th>
-          ))
-        }
-      </tr>
-    </thead>
     {
       sections.map((section) => (
         <tbody>

@@ -99,12 +99,12 @@ const filingMark = uscisMark("dates_for_filing");
   <div class="toolbar">
     <div class="segments" role="group" aria-label="表A或表B">
       <label for="chart-final">
-        表A 最终裁定日
         {finalMark && <span class="uscis-mark">{finalMark}</span>}
+        <span class="seg-text">表A 最终裁定日</span>
       </label>
       <label for="chart-filing">
-        表B 递件日
         {filingMark && <span class="uscis-mark">{filingMark}</span>}
+        <span class="seg-text">表B 递件日</span>
       </label>
     </div>
     <div class="country-row">

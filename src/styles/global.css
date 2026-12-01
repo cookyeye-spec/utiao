@@ -408,8 +408,14 @@ p {
   font-size: 14px;
 }
 
+.crumbs li {
+  display: inline-flex;
+  align-items: center;
+}
+
 .crumbs li:not(:last-child)::after {
-  content: " / ";
+  content: "/";
+  margin-inline: 0.4rem;
   color: var(--c-muted);
 }
 
@@ -417,8 +423,12 @@ p {
   background: var(--c-bg-soft);
   border: 1px solid var(--c-border);
   border-radius: 8px;
-  padding: 12px 14px;
-  margin: 16px 0;
+  padding: 0.75rem 0.875rem;
+  margin: 1rem 0;
+}
+
+.highlights h2 {
+  margin-top: 0;
 }
 
 .highlights ul {
@@ -916,9 +926,11 @@ p {
   min-width: 0;
   min-height: 2.75rem;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 0.4rem;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-end;
+  gap: 0.15rem;
+  padding: 0.35rem 0.45rem;
   border-radius: 0.5rem;
   background: var(--c-primary-soft);
   color: var(--c-primary);
@@ -928,13 +940,19 @@ p {
   line-height: 1.2;
 }
 
+.seg-text {
+  display: block;
+}
+
 .uscis-mark {
-  position: absolute;
-  top: 0.15rem;
-  right: 0.3rem;
+  position: static;
+  display: block;
+  max-width: 100%;
   font-size: 0.8125rem;
   font-weight: 600;
-  line-height: 1;
+  line-height: 1.2;
+  text-align: right;
+  white-space: normal;
 }
 
 .segments label[for="chart-final"] {
@@ -954,11 +972,6 @@ p {
   color: #fff;
 }
 
-.uscis-mark {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  line-height: 1.2;
-}
 
 .country-row {
   display: flex;
@@ -1052,6 +1065,12 @@ p {
   z-index: 2;
   font-size: 0.875rem;
   font-weight: 600;
+}
+
+@media (max-width: 719px) {
+  .all-countries:checked ~ .panels .section-head th {
+    position: static;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -1252,6 +1271,14 @@ p {
     min-height: 2.75rem;
     display: inline-flex;
     align-items: center;
+  }
+
+  .crumbs li.crumb-parent a::before {
+    content: "‹\00a0";
+  }
+
+  .crumbs li::after {
+    content: none;
   }
 }
 

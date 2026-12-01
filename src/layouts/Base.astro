@@ -107,7 +107,7 @@ const colorStyle = [
                   return (
                     <li class:list={[parent && "crumb-parent", index === crumbs.length - 1 && "crumb-current"]}>
                       {index < crumbs.length - 1 ? (
-                        <a href={crumb.href}>{parent ? `‹ ${crumb.name}` : crumb.name}</a>
+                        <a href={crumb.href}>{crumb.name}</a>
                       ) : (
                         <span>{crumb.name}</span>
                       )}
