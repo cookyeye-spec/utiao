@@ -1,0 +1,43 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { site } from "../../../config/site.mjs";
+import { chineseDate } from "../../../lib/dates";
+import { newsPath, publishedNews } from "../../../lib/news";
+import { collectionLd } from "../../../lib/seo";
+
+const posts = await publishedNews("flash");
+const title = `美国移民快讯 | ${site.name}`;
+const description = "美国移民政策重大变化即时快讯，附官方原文链接。";
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "新闻", href: "/news/" },
+  { name: "快讯", href: "/news/flash/" },
+];
+const jsonLd = collectionLd(
+  "美国移民快讯",
+  "/news/flash/",
+  posts.map((post) => newsPath(post)),
+);
+---
+
+<Base title={title} description={description} crumbs={crumbs} jsonLd={[jsonLd]}>
+  <h1>美国移民快讯</h1>
+  <p>政策有重大变化时单独发一条，并链到官方原文。</p>
+  {
+    posts.length === 0 ? (
+      <p class="empty">还没有已发布的快讯。</p>
+    ) : (
+      posts.map((post) => (
+        <article class="news-card">
+          <h2>
+            <a href={newsPath(post)}>{post.data.title}</a>
+          </h2>
+          <p class="muted">
+            <time datetime={post.data.date}>{chineseDate(post.data.date)}</time>
+          </p>
+          <p>{post.data.summary}</p>
+        </article>
+      ))
+    )
+  }
+</Base>

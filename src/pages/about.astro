@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../config/site.mjs";
+
+const title = `关于油条网 | ${site.name}`;
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "关于", href: "/about/" },
+];
+---
+
+<Base title={title} description={site.aboutDescription} crumbs={crumbs}>
+  <h1>关于油条网</h1>
+  <p>
+    油条网是一个简体中文站，用来查阅美国移民签证排期（Visa Bulletin）。名字和域名 utiao.com
+    同音，内容只谈排期，不谈吃的。
+  </p>
+  <p>
+    我们把美国国务院每月公布的最终裁定日（表A，Final Action Dates）和递件日（表B，Dates for
+    Filing）整理成表格。默认列出中国大陆和其他国家，也可以展开印度、墨西哥和菲律宾。职业移民（EB）和亲属移民（F）都在。
+  </p>
+  <p>
+    数据来自国务院签证排期原文，页面上会写明 USCIS 当月让职业类和亲属类分别用哪张表。官方发布后，通常会在一两天内更新到本站。历史排期准备从 2015年10
+    月补起，仓库里还没有的月份不会先写上。
+  </p>
+  <p>本站只做信息整理，不提供个案咨询，也不推荐律师或中介。署名：{site.byline}。</p>
+  <p>
+    联系：<a href={`mailto:${site.email}`}>{site.email}</a>
+  </p>
+  <p>{site.slogan}</p>
+</Base>

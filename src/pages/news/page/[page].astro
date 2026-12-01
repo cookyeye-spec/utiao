@@ -1,0 +1,38 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NewsStream from "../../../components/NewsStream.astro";
+import { site } from "../../../config/site.mjs";
+import { newsPath, publishedNews } from "../../../lib/news";
+import { collectionLd } from "../../../lib/seo";
+
+export async function getStaticPaths() {
+  const posts = await publishedNews();
+  const total = Math.ceil(posts.length / site.newsPageSize);
+  const paths = [];
+  for (let page = 2; page <= total; page += 1) {
+    paths.push({ params: { page: String(page) } });
+  }
+  return paths;
+}
+
+const page = Number(Astro.params.page);
+const posts = await publishedNews();
+const slice = posts.slice((page - 1) * site.newsPageSize, page * site.newsPageSize);
+const title = `美国移民新闻 · 第${page}页 | ${site.name}`;
+const description = "每周一篇美国移民政策周报，大事随时快讯，消息来自美国国务院、USCIS 等官方来源。";
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "新闻", href: "/news/" },
+  { name: `第${page}页`, href: `/news/page/${page}/` },
+];
+const jsonLd = collectionLd(
+  `美国移民新闻 · 第${page}页`,
+  `/news/page/${page}/`,
+  slice.map((post) => newsPath(post)),
+);
+---
+
+<Base title={title} description={description} crumbs={crumbs} jsonLd={[jsonLd]}>
+  <h1>美国移民新闻</h1>
+  <NewsStream page={page} />
+</Base>

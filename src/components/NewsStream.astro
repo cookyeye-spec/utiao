@@ -1,0 +1,57 @@
+---
+import { site } from "../config/site.mjs";
+import NewsCard from "./NewsCard.astro";
+import { publishedNews } from "../lib/news";
+
+interface Props {
+  page: number;
+}
+
+const { page } = Astro.props;
+const posts = await publishedNews();
+const pageSize = site.newsPageSize;
+const totalPages = Math.max(1, Math.ceil(posts.length / pageSize));
+const slice = posts.slice((page - 1) * pageSize, page * pageSize);
+const weekly = posts.find((post) => post.data.type === "weekly");
+---
+
+<div class="news-layout">
+  <div>
+    {
+      page === 1 && (
+        <section>
+          <h2>本周周报</h2>
+          {weekly ? (
+            <NewsCard post={weekly} featured />
+          ) : (
+            <p class="empty">
+              本周还没有周报。{site.weeklyCadence}。有大事时另发快讯。
+            </p>
+          )}
+        </section>
+      )
+    }
+    <section>
+      <h2>{page === 1 ? "全部新闻" : `第${page}页`}</h2>
+      {
+        slice.length === 0 ? (
+          <p class="empty">还没有已发布的周报或快讯。</p>
+        ) : (
+          slice.map((post) => <NewsCard post={post} />)
+        )
+      }
+      {
+        totalPages > 1 && (
+          <nav class="pager" aria-label="分页">
+            {page > 1 && <a href={page === 2 ? "/news/" : `/news/page/${page - 1}/`}>上一页</a>}
+            {page < totalPages && <a href={`/news/page/${page + 1}/`}>下一页</a>}
+          </nav>
+        )
+      }
+    </section>
+  </div>
+  <aside class="news-side">
+    <a href="/">本月排期</a>
+    <a href="/bulletin/">全部月份</a>
+  </aside>
+</div>

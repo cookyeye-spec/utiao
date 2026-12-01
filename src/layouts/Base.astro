@@ -1,0 +1,127 @@
+---
+import "../styles/global.css";
+import { site } from "../config/site.mjs";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import JsonLd from "../components/JsonLd.astro";
+import { breadcrumbLd, orgGraph, type Crumb } from "../lib/seo";
+
+interface Props {
+  title: string;
+  description: string;
+  crumbs?: Crumb[];
+  jsonLd?: unknown[];
+  ogType?: "website" | "article";
+  noindex?: boolean;
+  wide?: boolean;
+  canonicalPath?: string;
+}
+
+const {
+  title,
+  description,
+  crumbs = [],
+  jsonLd = [],
+  ogType = "website",
+  noindex = false,
+  wide = false,
+  canonicalPath,
+} = Astro.props;
+
+const path =
+  canonicalPath ??
+  (Astro.url.pathname.endsWith("/") || /\.[a-z0-9]+$/i.test(Astro.url.pathname)
+    ? Astro.url.pathname
+    : `${Astro.url.pathname}/`);
+const canonical = new URL(path, site.url).href;
+const image = `${site.url}/og-default.png`;
+const colorStyle = [
+  ["--c-primary", site.colors.primary],
+  ["--c-primary-soft", site.colors.primarySoft],
+  ["--c-text", site.colors.text],
+  ["--c-muted", site.colors.muted],
+  ["--c-border", site.colors.border],
+  ["--c-bg", site.colors.bg],
+  ["--c-bg-soft", site.colors.bgSoft],
+  ["--c-advance", site.colors.advance],
+  ["--c-advance-ink", site.colors.advanceInk],
+  ["--c-retrogress", site.colors.retrogress],
+  ["--c-unchanged", site.colors.unchanged],
+  ["--c-flash", site.colors.flash],
+]
+  .map(([name, value]) => `${name}:${value}`)
+  .join(";");
+---
+
+<!doctype html>
+<html lang={site.lang} style={colorStyle}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:locale" content={site.ogLocale} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={site.fullName} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    <meta name="theme-color" content={site.colors.primary} />
+    <JsonLd data={orgGraph()} />
+    {crumbs.length > 0 && <JsonLd data={breadcrumbLd(crumbs)} />}
+    {jsonLd.map((data) => <JsonLd data={data} />)}
+    {
+      site.analytics.token && (
+        <script
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: site.analytics.token })}
+        />
+      )
+    }
+  </head>
+<body class:list={[site.countries.desktop === "all" && "countries-desktop-all"]}>
+    <Header />
+    <main class={wide ? "wrap wrap-wide" : "wrap wrap-narrow"} id="main">
+      {
+        crumbs.length > 0 && (
+          <nav class="crumbs" aria-label="面包屑">
+            <ol>
+              {
+                crumbs.map((crumb, index) => {
+                  const parent = index === crumbs.length - 2;
+                  return (
+                    <li class:list={[parent && "crumb-parent", index === crumbs.length - 1 && "crumb-current"]}>
+                      {index < crumbs.length - 1 ? (
+                        <a href={crumb.href}>{crumb.name}</a>
+                      ) : (
+                        <span>{crumb.name}</span>
+                      )}
+                    </li>
+                  );
+                })
+              }
+            </ol>
+          </nav>
+        )
+      }
+      <slot />
+    </main>
+    <Footer />
+    <script src="/tabs.js" defer></script>
+  </body>
+</html>

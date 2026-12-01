@@ -1,0 +1,72 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../config/site.mjs";
+import { getMonths } from "../lib/bulletins";
+import { monthLabel } from "../lib/dates";
+
+const months = [...getMonths()].reverse();
+const title = `数据来源与方法 | ${site.name}`;
+const description =
+  "说明表A最终裁定日和表B递件日的区别、USCIS 每月如何指定用表，以及油条网的排期数据来自国务院原文、如何更新。";
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "数据来源", href: "/sources/" },
+];
+---
+
+<Base title={title} description={description} crumbs={crumbs}>
+  <h1>数据来源与方法</h1>
+  <h2>官方来源</h2>
+  <ul>
+    <li>
+      <a href="https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html" rel="noopener noreferrer">
+        美国国务院 Visa Bulletin
+      </a>
+      。每个月的原文链接写在当月页面上。
+    </li>
+    <li>
+      <a
+        href="https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin"
+        rel="noopener noreferrer"
+      >
+        USCIS Adjustment of Status Filing Charts
+      </a>
+      。USCIS 每月指定身份调整申请看表A还是表B。
+    </li>
+  </ul>
+  <h2>表A和表B</h2>
+  <p>
+    最终裁定日（表A，Final Action Dates）是国务院签证排期里的一张表。优先日（Priority
+    Date）早于表上的日期，才进入可以最终裁定签证的范围。
+  </p>
+  <p>
+    递件日（表B，Dates for Filing）是另一张表。人已经在美国境内、准备向 USCIS 交身份调整（I-485）时，要看
+    USCIS 这个月指定用哪一张，不能自己挑比较早的那张。
+  </p>
+  <p>
+    职业类和亲属类是分开指定的。本站在当月页面写明「职业类用表A / 表B，亲属类用表A /
+    表B」，并链接 USCIS 公告。数据里没有这份指定时，页面不写。
+  </p>
+  <h2>C 和 U</h2>
+  <p>C（当前）表示该类别当前没有排期。U（不可用）表示该类别当前没有签证名额。表格里保持这两个代号，不改成别的说法。</p>
+  <h2>本站怎么更新</h2>
+  <p>
+    页面在构建时由 <code>data/bulletin-YYYY-MM.json</code> 生成，不在浏览器里再请求一份数据。表格中的日期直接使用数据文件里的
+    ISO 日期；C 和 U 用原文代号。本站不改写、不推算这些日期。
+  </p>
+  <p>
+    和上月的差别直接使用 <code>changes-YYYY-MM.json</code> 里每一格的 <code>text_zh</code>（例如「前进 1 个月」「不变」），页面不另行换算。
+  </p>
+  <p>国务院公布新的一个月之后，通常会在 1 到 2 天内把新的 JSON 放进仓库并重新构建。</p>
+  <h2>目前收录</h2>
+  <ul>
+    {
+      months.map((month) => (
+        <li>
+          <a href={`/bulletin/${month.id}/`}>{monthLabel(month.id)}</a>
+        </li>
+      ))
+    }
+  </ul>
+  <p>准备从{monthLabel(site.historyStart)}起补历史。没有放进 data/ 的月份不会出现。</p>
+</Base>

@@ -1,0 +1,102 @@
+---
+import { render } from "astro:content";
+import Base from "../../../layouts/Base.astro";
+import { site } from "../../../config/site.mjs";
+import { chineseDate, weekLabel } from "../../../lib/dates";
+import { flashesDuring, newsPath, publishedNews } from "../../../lib/news";
+import { newsArticleLd } from "../../../lib/seo";
+
+export async function getStaticPaths() {
+  const posts = await publishedNews("weekly");
+  return posts.map((post) => ({ params: { slug: post.data.slug } }));
+}
+
+const slug = Astro.params.slug ?? "";
+const posts = await publishedNews("weekly");
+const post = posts.find((entry) => entry.data.slug === slug);
+if (!post) throw new Error(`没有周报 ${slug}`);
+const { Content } = await render(post);
+const ordered = [...posts].sort((a, b) => (a.data.date < b.data.date ? -1 : 1));
+const index = ordered.findIndex((entry) => entry.data.slug === slug);
+const prev = index > 0 ? ordered[index - 1] : null;
+const next = index >= 0 && index < ordered.length - 1 ? ordered[index + 1] : null;
+const flashes = flashesDuring(post, await publishedNews("flash"));
+const path = newsPath(post);
+const label = weekLabel(post.data.slug, post.data.week_start ?? null, post.data.week_end ?? null);
+const title = `${post.data.title} | ${site.name}`;
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "新闻", href: "/news/" },
+  { name: "周报", href: "/news/weekly/" },
+  { name: label, href: path },
+];
+const jsonLd = newsArticleLd({
+  path,
+  headline: post.data.title,
+  description: post.data.summary,
+  datePublished: post.data.date,
+  dateModified: post.data.updated ?? post.data.date,
+  citations: (post.data.sources ?? []).map((source) => source.url),
+  series: true,
+});
+---
+
+<Base title={title} description={post.data.summary} crumbs={crumbs} ogType="article" jsonLd={[jsonLd]}>
+  <p class="kicker"><a href="/news/weekly/">油条移民周报</a></p>
+  <h1>{post.data.title}</h1>
+  <p class="meta-line">
+    周期：{label} · 发布：<time datetime={post.data.date}>{chineseDate(post.data.date)}</time>
+  </p>
+  {
+    post.data.highlights && post.data.highlights.length > 0 && (
+      <section class="highlights">
+        <h2>本周三件事</h2>
+        <ol>
+          {post.data.highlights.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ol>
+      </section>
+    )
+  }
+  <div class="prose">
+    <Content />
+  </div>
+  {
+    flashes.length > 0 && (
+      <section>
+        <h2>本周快讯</h2>
+        <ul>
+          {flashes.map((flash) => (
+            <li>
+              <a href={newsPath(flash)}>{flash.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+  {
+    post.data.sources && post.data.sources.length > 0 && (
+      <section class="source-block">
+        <h2>来源</h2>
+        <ul>
+          {post.data.sources.map((source) => (
+            <li>
+              <a href={source.url} rel="noopener noreferrer">
+                {source.name}
+                {source.date ? `，${chineseDate(source.date)}` : ""}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+  <nav class="prevnext" aria-label="其他周报">
+    {prev ? <a href={newsPath(prev)}>上一期</a> : <span>没有更早的一期</span>}
+    <a href="/news/weekly/">全部周报</a>
+    {next ? <a href={newsPath(next)}>下一期</a> : <span>没有更新的一期</span>}
+  </nav>
+  <p class="disclaimer">{site.disclaimer}</p>
+</Base>

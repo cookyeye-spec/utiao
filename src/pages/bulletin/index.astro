@@ -1,0 +1,43 @@
+---
+import Base from "../../layouts/Base.astro";
+import { site } from "../../config/site.mjs";
+import { archiveBlurb, getMonths, groupedByYear, latestMonth } from "../../lib/bulletins";
+import { monthLabel } from "../../lib/dates";
+import { collectionLd } from "../../lib/seo";
+
+const months = getMonths();
+const latest = latestMonth();
+const groups = groupedByYear(months);
+const title = `美国移民排期历史（每月 Visa Bulletin） | ${site.name}`;
+const description = "历年每月美国移民排期表汇总，按月份查看职业移民与亲属移民的表A、表B。";
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "排期归档", href: "/bulletin/" },
+];
+const jsonLd = collectionLd(
+  "美国移民排期历史",
+  "/bulletin/",
+  [...months].reverse().map((month) => `/bulletin/${month.id}/`),
+);
+---
+
+<Base title={title} description={description} crumbs={crumbs} jsonLd={[jsonLd]}>
+  <h1>美国移民排期历史</h1>
+  <p>按月份查看职业移民与亲属移民的最终裁定日（表A）和递件日（表B）。每行附上中国大陆 EB-2、EB-3 表A。</p>
+  {
+    groups.map((group) => (
+      <section>
+        <h2>{group.year}年</h2>
+        {group.months.map((month) => (
+          <a class="month-row" href={`/bulletin/${month.id}/`}>
+            <strong>
+              {monthLabel(month.id)}
+              {month.id === latest.id && <span class="tag-latest">最新</span>}
+            </strong>
+            <span class="muted"> · {archiveBlurb(month)}</span>
+          </a>
+        ))}
+      </section>
+    ))
+  }
+</Base>

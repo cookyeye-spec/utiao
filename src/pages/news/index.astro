@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import NewsStream from "../../components/NewsStream.astro";
+import { site } from "../../config/site.mjs";
+import { newsPath, publishedNews } from "../../lib/news";
+import { collectionLd } from "../../lib/seo";
+
+const posts = await publishedNews();
+const title = `美国移民新闻 · 周报与快讯 | ${site.name}`;
+const description = "每周一篇美国移民政策周报，大事随时快讯，消息来自美国国务院、USCIS 等官方来源。";
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "新闻", href: "/news/" },
+];
+const jsonLd = collectionLd(
+  "美国移民新闻",
+  "/news/",
+  posts.slice(0, site.newsPageSize).map((post) => newsPath(post)),
+);
+---
+
+<Base title={title} description={description} crumbs={crumbs} jsonLd={[jsonLd]}>
+  <h1>美国移民新闻</h1>
+  <p>每周一篇周报，有大事时另发快讯。消息只转述美国国务院、USCIS 等官方来源。</p>
+  <NewsStream page={1} />
+</Base>

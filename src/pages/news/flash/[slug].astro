@@ -1,0 +1,81 @@
+---
+import { render } from "astro:content";
+import Base from "../../../layouts/Base.astro";
+import { site } from "../../../config/site.mjs";
+import { chineseDate } from "../../../lib/dates";
+import { newsPath, publishedNews } from "../../../lib/news";
+import { newsArticleLd } from "../../../lib/seo";
+
+export async function getStaticPaths() {
+  const posts = await publishedNews("flash");
+  return posts.map((post) => ({ params: { slug: post.data.slug } }));
+}
+
+const slug = Astro.params.slug ?? "";
+const posts = await publishedNews("flash");
+const post = posts.find((entry) => entry.data.slug === slug);
+if (!post) throw new Error(`没有快讯 ${slug}`);
+const { Content } = await render(post);
+const path = newsPath(post);
+const weeklies = await publishedNews("weekly");
+const related = weeklies.filter((weekly) => {
+  if (!weekly.data.week_start || !weekly.data.week_end) return false;
+  const day = post.data.date.slice(0, 10);
+  return day >= weekly.data.week_start.slice(0, 10) && day <= weekly.data.week_end.slice(0, 10);
+});
+const title = `${post.data.title} | ${site.name}`;
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "新闻", href: "/news/" },
+  { name: "快讯", href: "/news/flash/" },
+  { name: post.data.title, href: path },
+];
+const jsonLd = newsArticleLd({
+  path,
+  headline: post.data.title,
+  description: post.data.summary,
+  datePublished: post.data.date,
+  dateModified: post.data.updated ?? post.data.date,
+  citations: (post.data.sources ?? []).map((source) => source.url),
+  series: false,
+});
+---
+
+<Base title={title} description={post.data.summary} crumbs={crumbs} ogType="article" jsonLd={[jsonLd]}>
+  <p><span class="badge-flash">快讯</span></p>
+  <h1>{post.data.title}</h1>
+  <p class="meta-line">
+    发布时间：<time datetime={post.data.date}>{chineseDate(post.data.date)}</time>
+    · 最后更新：<time datetime={post.data.updated ?? post.data.date}>{chineseDate(post.data.updated ?? post.data.date)}</time>
+  </p>
+  <p class="lead"><strong>{post.data.summary}</strong></p>
+  <div class="prose">
+    <Content />
+  </div>
+  {
+    post.data.sources && post.data.sources.length > 0 && (
+      <p>
+        {post.data.sources.map((source) => (
+          <a class="btn" href={source.url} rel="noopener noreferrer">
+            官方原文：{source.name}
+          </a>
+        ))}
+      </p>
+    )
+  }
+  {
+    related.length > 0 && (
+      <section>
+        <h2>所属周报</h2>
+        <ul>
+          {related.map((weekly) => (
+            <li>
+              <a href={newsPath(weekly)}>{weekly.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+  <p class="disclaimer">{site.disclaimer}</p>
+</Base>

@@ -1,0 +1,30 @@
+---
+import { chineseDate } from "../lib/dates";
+import { newsPath, type NewsEntry } from "../lib/news";
+
+interface Props {
+  post: NewsEntry;
+  featured?: boolean;
+}
+
+const { post, featured = false } = Astro.props;
+const href = newsPath(post);
+const flash = post.data.type === "flash";
+---
+
+<article class={featured ? "news-card featured" : "news-card"}>
+  <p><span class={flash ? "badge-flash" : "badge-weekly"}>{flash ? "快讯" : "周报"}</span></p>
+  <h3><a href={href}>{post.data.title}</a></h3>
+  <p class="muted"><time datetime={post.data.date}>{chineseDate(post.data.date)}</time></p>
+  {featured && <p>{post.data.summary}</p>}
+  {
+    featured && post.data.highlights && post.data.highlights.length > 0 && (
+      <ul>
+        {post.data.highlights.slice(0, 3).map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    )
+  }
+  {!featured && <p>{post.data.summary}</p>}
+</article>

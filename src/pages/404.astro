@@ -1,0 +1,21 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../config/site.mjs";
+
+const title = `页面不存在 | ${site.name}`;
+const description = "这个地址没有对应的页面。";
+const crumbs = [
+  { name: "首页", href: "/" },
+  { name: "未找到", href: "/404.html" },
+];
+---
+
+<Base title={title} description={description} crumbs={crumbs} noindex canonicalPath="/404.html">
+  <h1>这一页没有排期</h1>
+  <p>这一行是空的。地址可能写错了，或者这一页还没做。</p>
+  <p>
+    <a href="/">看本月排期</a>
+    ·
+    <a href="/bulletin/">看全部月份</a>
+  </p>
+</Base>
